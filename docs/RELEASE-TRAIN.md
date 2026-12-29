@@ -47,6 +47,22 @@ source commits, exact filenames, public artifact links and SHA-256 digests.
 | [Kloeden](https://github.com/alejandro-soto-franco/kloeden/releases/tag/v0.2.0) | — | — | [0.2.0 source and evidence](https://github.com/alejandro-soto-franco/kloeden/releases/download/v0.2.0/kloeden-0.2.0-source.tar.gz); exact common-input terminal replay, independent RNG provenance and corrected digital score. No speedup claim. |
 | [Daft rotation](https://github.com/alejandro-soto-franco/daft-rotation/releases/tag/v0.2.0) | — | [0.2.0 (GitHub)](https://github.com/alejandro-soto-franco/daft-rotation/releases/tag/v0.2.0) | Three exact manylinux wheels and sdist; pinned experimental host, SO(3) arithmetic, adversarial 6D and 39 Python tests per version. PyPI pending. |
 
+## Consolidated project families
+
+The inventory counts released artifacts, not historical repository names.
+
+- [Pathwise](https://github.com/alejandro-soto-franco/pathwise) and [Hurst](https://github.com/alejandro-soto-franco/hurst)
+  now point to [Kunita](https://github.com/alejandro-soto-franco/kunita) as the
+  ongoing stochastic-analysis umbrella. The alpha integrates existing
+  capabilities but is not a complete drop-in replacement; historical packages
+  and repository histories remain intact.
+- [Plancherel](https://github.com/alejandro-soto-franco/plancherel) is the primary
+  successor to gpufft. The existing gpufft package route remains available;
+  the paired compatibility wheel is qualified on GitHub, not yet a PyPI
+  migration.
+- Elworthy remains a supported sensitivity backend; Kloeden is the separate
+  reproducibility benchmark companion.
+
 ## Reading the evidence
 
 The listed checks apply to the exact artifacts, platforms and finite test
