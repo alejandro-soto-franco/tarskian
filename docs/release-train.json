@@ -1447,6 +1447,98 @@
         }
       ],
       "scope": "Two Rust crates; corrected Vulkan allocation identity, 144 round trips and 138 consecutive reuses on Mesa and RTX 5060, physical CUDA/Vulkan shared roundtrip. No new Python wheel."
+    },
+    {
+      "batch": "2027.01-vonkarman-spectral",
+      "member": "vonkarman",
+      "verified_at": "2026-12-29T15:00:27.186157+00:00",
+      "source_commit": "73fcef67ecd51e5caa325de936977047a8155cf0",
+      "release_tag": "vonkarman-0.3.1",
+      "github_release": "https://github.com/alejandro-soto-franco/vonkarman/releases/tag/vonkarman-0.3.1",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "vonkarman-core",
+          "version": "0.3.1",
+          "filename": "vonkarman-core-0.3.1.crate",
+          "sha256": "2af4e405d3396c4ce31d5fc2ec62963925d1d69b655c9641f74f6647d03fc94d",
+          "size_bytes": 10660,
+          "public_url": "https://static.crates.io/crates/vonkarman-core/vonkarman-core-0.3.1.crate",
+          "source_commit": "73fcef67ecd51e5caa325de936977047a8155cf0"
+        },
+        {
+          "registry": "crates.io",
+          "name": "vonkarman-fft",
+          "version": "0.3.1",
+          "filename": "vonkarman-fft-0.3.1.crate",
+          "sha256": "47cf13583f5e7d3fd8184d5875de8eaa29ed224e51ccd1f9775e0c8627d55616",
+          "size_bytes": 16494,
+          "public_url": "https://static.crates.io/crates/vonkarman-fft/vonkarman-fft-0.3.1.crate",
+          "source_commit": "73fcef67ecd51e5caa325de936977047a8155cf0"
+        },
+        {
+          "registry": "crates.io",
+          "name": "vonkarman-diag",
+          "version": "0.3.1",
+          "filename": "vonkarman-diag-0.3.1.crate",
+          "sha256": "b2f71c17bf3eaccf06542b8814cbfa6d655f7ae0c1e706f2c9fbc577cbf5f38b",
+          "size_bytes": 15837,
+          "public_url": "https://static.crates.io/crates/vonkarman-diag/vonkarman-diag-0.3.1.crate",
+          "source_commit": "73fcef67ecd51e5caa325de936977047a8155cf0"
+        },
+        {
+          "registry": "github",
+          "name": "vonkarman-source",
+          "version": "0.3.1",
+          "filename": "vonkarman-0.3.1-source-with-lock.tar.gz",
+          "sha256": "9b7e9e9ce0cd172a88884584f3ab972c2c82c6798209d30420b7b54a6990bb29",
+          "size_bytes": 321868,
+          "public_url": "https://github.com/alejandro-soto-franco/vonkarman/releases/download/vonkarman-0.3.1/vonkarman-0.3.1-source-with-lock.tar.gz",
+          "source_commit": "73fcef67ecd51e5caa325de936977047a8155cf0"
+        },
+        {
+          "registry": "github",
+          "name": "vonkarman-qualification",
+          "version": "0.3.1",
+          "filename": "vonkarman-spectral-contract-receipt.json",
+          "sha256": "f08e3c2449cbf4be16406a94b523622d77a3a78a40abaa6f7e24800b6518100c",
+          "size_bytes": 1943,
+          "public_url": "https://github.com/alejandro-soto-franco/vonkarman/releases/download/vonkarman-0.3.1/vonkarman-spectral-contract-receipt.json",
+          "source_commit": "73fcef67ecd51e5caa325de936977047a8155cf0"
+        }
+      ],
+      "scope": "Correct odd signed DFT indices, real half-plane weights, physical shells, odd dealiasing and real-field initialization; three registry crates, tagged periodic source only; exact Tarskian finite witness."
+    },
+    {
+      "batch": "2027.01-plancherel-python-patch",
+      "member": "plancherel",
+      "verified_at": "2026-12-29T15:00:27.186157+00:00",
+      "source_commit": "3a42e4cf28dfc61d75de8c60d3138a1331433efa",
+      "release_tag": "plancherel-python-1.0.1",
+      "github_release": "https://github.com/alejandro-soto-franco/plancherel/releases/tag/plancherel-python-1.0.1",
+      "artifacts": [
+        {
+          "registry": "github",
+          "name": "plancherel",
+          "version": "1.0.1",
+          "filename": "plancherel-1.0.1-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "049794add908150052d04c5433177c789fdc79fad87b4c5c244c81b94a063373",
+          "size_bytes": 5037129,
+          "public_url": "https://github.com/alejandro-soto-franco/plancherel/releases/download/plancherel-python-1.0.1/plancherel-1.0.1-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "source_commit": "3a42e4cf28dfc61d75de8c60d3138a1331433efa"
+        },
+        {
+          "registry": "github",
+          "name": "gpufft",
+          "version": "1.0.1",
+          "filename": "gpufft-1.0.1-py3-none-any.whl",
+          "sha256": "39befd6ade081275183092511e9614405e4a2829954d2500427c08fc7c0f996d",
+          "size_bytes": 6790,
+          "public_url": "https://github.com/alejandro-soto-franco/plancherel/releases/download/plancherel-python-1.0.1/gpufft-1.0.1-py3-none-any.whl",
+          "source_commit": "3a42e4cf28dfc61d75de8c60d3138a1331433efa"
+        }
+      ],
+      "scope": "Two byte-identical portable wheel builds, installed real glibc 2.28 admission and missing CUDA, 522 rational complex outputs each on Mesa, physical Vulkan and physical CUDA, 96 concurrent Vulkan round trips on both adapters. GitHub only; PyPI unchanged."
     }
   ]
 }

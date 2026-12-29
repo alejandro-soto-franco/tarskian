@@ -6,8 +6,8 @@ once. Tarskian is the shared certificate and checked-runtime interface; each
 scientific library retains authority over its mathematical model and numerical
 assumptions.
 
-The current published inventory records **23 batches across 21 projects,
-including 62 Rust crate versions**. This is an evolving train, not an
+The current published inventory records **26 batches across 22 projects,
+including 67 Rust crate versions**. This is an evolving train, not an
 assertion that every planned project or platform has shipped.
 
 See the [machine-readable artifact inventory](release-train.json) for immutable
@@ -39,6 +39,8 @@ source commits, exact filenames, public artifact links and SHA-256 digests.
 | [Elworthy](https://github.com/alejandro-soto-franco/elworthy/releases/tag/elworthy-verified-dec29) | [0.1.4](https://crates.io/crates/elworthy/0.1.4) (6 crates) | [0.1.4](https://pypi.org/project/elworthy/0.1.4/) | Exact packaged tests, checked JIT and stochastic sensitivity contracts, finite Tarskian receipt and glibc 2.28 Python replay. Kunita compatibility backend. |
 | [Kunita](https://github.com/alejandro-soto-franco/kunita/releases/tag/v0.1.0-alpha.2) | [0.1.0-alpha.2](https://crates.io/crates/kunita/0.1.0-alpha.2) | [0.1.0a2 (GitHub)](https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/kunita-0.1.0a2-cp310-abi3-manylinux_2_28_x86_64.whl) | Verified Elworthy 0.1.4 terminal score via Rust, Python, C and Julia; exact geometry and seeded finite likelihood-score comparisons. PyPI pending. |
 | [Plancherel](https://github.com/alejandro-soto-franco/plancherel/releases/tag/plancherel-rust-1.0.1) | [1.0.1](https://crates.io/crates/plancherel/1.0.1) (2 crates) | — | Vulkan allocation-lifetime correction; 144 round trips including 138 consecutive handle reuses on Mesa and RTX 5060, CUDA/Vulkan interop. No new Python wheel. |
+| [VonKarman](https://github.com/alejandro-soto-franco/vonkarman/releases/tag/vonkarman-0.3.1) | [0.3.1](https://crates.io/crates/vonkarman-core/0.3.1) (3 crates) | — | Odd-grid spectral and real-field corrections; finite exact witness; periodic source only. |
+| [Plancherel Python](https://github.com/alejandro-soto-franco/plancherel/releases/tag/plancherel-python-1.0.1) | — | [1.0.1 (GitHub)](https://github.com/alejandro-soto-franco/plancherel/releases/download/plancherel-python-1.0.1/plancherel-1.0.1-cp310-abi3-manylinux_2_28_x86_64.whl) | Exact paired wheels; old glibc import, Mesa and physical CUDA/Vulkan rational checks and concurrent Vulkan. PyPI pending. |
 
 ## Reading the evidence
 
