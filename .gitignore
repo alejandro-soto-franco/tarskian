@@ -1,0 +1,5 @@
+/target/
+/proof/*.olean
+/proof/*.ilean
+/logs/
+/build/

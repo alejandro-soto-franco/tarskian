@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+: "${TARSKIAN_LIB:?absolute path to libtarskian.so required}"
+: "${TARSKIAN_RUSTC:=$(command -v rustc)}"
+backend="${1:-0}"; out="${2:-build/cpu}"
+mkdir -p "$out"
+export LD_LIBRARY_PATH="$(dirname "$TARSKIAN_LIB"):${LD_LIBRARY_PATH:-}"
+"$TARSKIAN_RUSTC" --edition=2024 rust_demo.rs -L "native=$(dirname "$TARSKIAN_LIB")" -C linker=/usr/bin/cc -o "$out/rust_demo"
+python3 python_demo.py "$backend" "$out"
+python3 check_certificate.py "$out/certificate.json"
+"$out/rust_demo" "$backend" "$out/rust.txt"
+julia --startup-file=no julia_demo.jl "$backend" "$out/julia.txt"
+cmp "$out/final.txt" "$out/rust.txt"
+cmp "$out/final.txt" "$out/julia.txt"
+sha256sum "$out/final.txt" "$out/certificate.json"

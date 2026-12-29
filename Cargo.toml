@@ -1,0 +1,24 @@
+[package]
+name = "tarskian"
+version = "0.1.0-alpha.1"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+authors = ["Alejandro Soto Franco"]
+description = "Proof-directed scientific execution and independent numerical certificates"
+repository = "https://github.com/alejandro-soto-franco/tarskian"
+readme = "README.md"
+include = ["src/**", "build.rs", "Cargo.toml", "Cargo.lock", "README.md", "LICENSE-*", "include/**", "docs/TRUST.md"]
+publish = false # candidate; enable only after exact freeze and registry preflight
+
+[lib]
+name = "tarskian"
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+overflow-checks = true
+panic = "unwind"
+
+[features]
+default = []
+experimental-gpu = []
+native-x86 = []
