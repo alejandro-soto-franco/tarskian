@@ -998,6 +998,35 @@
         }
       ],
       "scope": "Single stochastic-analysis crate, current Cartan geometry and consolidated rough processes; exact Linux Python wheel and pointer-free C/Julia ABI, finite phase receipt. PyPI pending."
+    },
+    {
+      "batch": "2027.01-charney",
+      "member": "charney",
+      "verified_at": "2026-12-29T10:59:14.144802+00:00",
+      "source_commit": "8162d9c36af41e2b30d98eb63bc201a40524bd41",
+      "release_tag": "charney-0.2.0",
+      "github_release": "https://github.com/alejandro-soto-franco/charney/releases/tag/charney-0.2.0",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "charney",
+          "version": "0.2.0",
+          "filename": "charney-0.2.0.crate",
+          "sha256": "c7380c6e78a18fccf1f9190880bf0fd5002276a5482a31608a6e09883a9a3418",
+          "size_bytes": 56957,
+          "public_url": "https://static.crates.io/crates/charney/charney-0.2.0.crate"
+        },
+        {
+          "registry": "github",
+          "name": "charney-mesh-certificate",
+          "version": "0.2.0",
+          "filename": "charney-mesh-certificate.tar.gz",
+          "sha256": "6ee577ae3b09c89f0d87744bf5f8d4a68d1e952ebb676b7bef0656b3e82493d3",
+          "size_bytes": 2108643,
+          "public_url": "https://github.com/alejandro-soto-franco/charney/releases/download/charney-0.2.0/charney-mesh-certificate.tar.gz"
+        }
+      ],
+      "scope": "Transactional finite-volume RK4 integration; eight finite mesh certificates and large-mesh exact serial/parallel comparison."
     }
   ]
 }
