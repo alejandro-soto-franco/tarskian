@@ -1103,6 +1103,71 @@
         }
       ],
       "scope": "Offline Graphviz WASM, source-level sorry indicators, exact VSIX installation on official VS Code 1.85.2 CLI and actual Chromium renderer checks; preview only, no full editor-host or Lean/Mathlib verification."
+    },
+    {
+      "batch": "2027.01-spirv-oxide",
+      "member": "spirv-oxide",
+      "verified_at": "2026-12-29T12:05:19.953910+00:00",
+      "source_commit": "cdc068395b60af403a1644ebdec6ed87faee2859",
+      "release_tag": "v0.1.0-alpha.1",
+      "github_release": "https://github.com/alejandro-soto-franco/spirv-oxide/releases/tag/v0.1.0-alpha.1",
+      "artifacts": [
+        {
+          "registry": "github",
+          "name": "spirv-oxide",
+          "version": "0.1.0-alpha.1",
+          "filename": "spirv-oxide-0.1.0-alpha.1-source.tar.gz",
+          "sha256": "888fedc2b963a2a32e652b5483d4c5057e2a565fb91b80a49472bc7177fe5f6d",
+          "size_bytes": 22332,
+          "public_url": "https://github.com/alejandro-soto-franco/spirv-oxide/releases/download/v0.1.0-alpha.1/spirv-oxide-0.1.0-alpha.1-source.tar.gz"
+        },
+        {
+          "registry": "github",
+          "name": "spirv-oxide-qualification",
+          "version": "0.1.0-alpha.1",
+          "filename": "spirv-oxide-qualification-evidence.tar.gz",
+          "sha256": "e6f00c72d26b5a5e6949e9753ee14187c2e6662b847289de1206ef70dff8fda1",
+          "size_bytes": 175680,
+          "public_url": "https://github.com/alejandro-soto-franco/spirv-oxide/releases/download/v0.1.0-alpha.1/spirv-oxide-qualification-evidence.tar.gz"
+        },
+        {
+          "registry": "github",
+          "name": "spirv-oxide-qualification",
+          "version": "0.1.0-alpha.1",
+          "filename": "spirv-oxide-smoke-linux-x86_64",
+          "sha256": "7e2ad1d92c5bc43b84d0060ded7bb0241a5d3b1b2df1550be3ada9c8f5a5249b",
+          "size_bytes": 575488,
+          "public_url": "https://github.com/alejandro-soto-franco/spirv-oxide/releases/download/v0.1.0-alpha.1/spirv-oxide-smoke-linux-x86_64"
+        },
+        {
+          "registry": "github",
+          "name": "spirv-oxide-qualification",
+          "version": "0.1.0-alpha.1",
+          "filename": "release-qualification.md",
+          "sha256": "667399493cd8cfecec9d350648a843600097abfbcfa83bc4d3b045ebbfe1209e",
+          "size_bytes": 1627,
+          "public_url": "https://github.com/alejandro-soto-franco/spirv-oxide/releases/download/v0.1.0-alpha.1/release-qualification.md"
+        },
+        {
+          "registry": "github",
+          "name": "spirv-oxide-qualification",
+          "version": "0.1.0-alpha.1",
+          "filename": "physical-smoke.log",
+          "sha256": "93ad605f1934bb5de89a0615aca0ff56491b43b2fe0fe1e6580d5615b36dacda",
+          "size_bytes": 436,
+          "public_url": "https://github.com/alejandro-soto-franco/spirv-oxide/releases/download/v0.1.0-alpha.1/physical-smoke.log"
+        },
+        {
+          "registry": "github",
+          "name": "spirv-oxide-qualification",
+          "version": "0.1.0-alpha.1",
+          "filename": "release-SHA256SUMS",
+          "sha256": "4b8407243ef4bc25b8167584fd98760e1cd58fcbfc42e67565da635ff45702c8",
+          "size_bytes": 487,
+          "public_url": "https://github.com/alejandro-soto-franco/spirv-oxide/releases/download/v0.1.0-alpha.1/release-SHA256SUMS"
+        }
+      ],
+      "scope": "Executable bounded typed u32 SSA to SPIR-V 1.3 and synchronous Vulkan; 24 modules, 2206 instructions independently matched, 6 mutations rejected, 16431 actual llvmpipe words, 143018 Tarskian widened arithmetic lanes, 455 exact RTX 5060 words. Source alpha and Linux smoke only; no Rust/MIR/Pliron front end or universal compiler proof."
     }
   ]
 }

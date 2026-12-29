@@ -6,7 +6,7 @@ once. Tarskian is the shared certificate and checked-runtime interface; each
 scientific library retains authority over its mathematical model and numerical
 assumptions.
 
-The current published inventory records **20 batches across 19 projects,
+The current published inventory records **21 batches across 20 projects,
 including 55 Rust crate versions**. This is an evolving train, not an
 assertion that every planned project or platform has shipped.
 
@@ -40,6 +40,8 @@ source commits, exact filenames, public artifact links and SHA-256 digests.
 
 
 | [Meridian VS Code](https://github.com/alejandro-soto-franco/meridian-vscode/releases/tag/v0.1.1) | — | — | [0.1.1 VSIX preview](https://github.com/alejandro-soto-franco/meridian-vscode/releases/download/v0.1.1/meridian-vscode-0.1.1.vsix); offline Graphviz and source-level indicators, exact CLI installation and Chromium checks. Full editor-host and Lean/Mathlib not qualified. |
+
+| [SPIR-V Oxide](https://github.com/alejandro-soto-franco/spirv-oxide/releases/tag/v0.1.0-alpha.1) | [0.1.0-alpha.1 source](https://github.com/alejandro-soto-franco/spirv-oxide/releases/download/v0.1.0-alpha.1/spirv-oxide-0.1.0-alpha.1-source.tar.gz) | — | Bounded typed SSA to SPIR-V + Vulkan; independent structural validation, 143,018 Tarskian widened arithmetic lanes and actual RTX 5060 smoke. No Rust/MIR front end. |
 
 ## Reading the evidence
 
