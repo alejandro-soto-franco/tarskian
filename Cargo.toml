@@ -7,8 +7,7 @@ authors = ["Alejandro Soto Franco"]
 description = "Proof-directed scientific execution and independent numerical certificates"
 repository = "https://github.com/alejandro-soto-franco/tarskian"
 readme = "README.md"
-include = ["src/**", "build.rs", "Cargo.toml", "Cargo.lock", "README.md", "LICENSE-*", "include/**", "docs/TRUST.md"]
-publish = false # candidate; enable only after exact freeze and registry preflight
+include = ["src/**", "build.rs", "Cargo.toml", "Cargo.lock", "README.md", "LICENSE-*", "include/**", "docs/TRUST.md", "docs/RELEASE-TRAIN.md"]
 
 [lib]
 name = "tarskian"

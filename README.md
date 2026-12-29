@@ -3,9 +3,13 @@
 **Compute. Certify. Reproduce.**
 
 A language-agnostic, proof-directed execution system for scientific computing.
-Alpha release candidate 0.1.0-alpha.1. Tarskian is an independent project, not a Rattle fork or a collection of partially verified dependencies. Its initial application is Worldvolume, but its semantics are not tied to biophysics.
+Alpha 0.1.0-alpha.1. Tarskian is an independent project, not a Rattle fork or a collection of partially verified dependencies. Its initial application is Worldvolume, but its semantics are not tied to biophysics.
 
 This alpha is a working vertical slice, not an end-to-end proof of arbitrary native CPU/GPU code. The default runtime supports checked unsigned integer pointwise programs and a fixed-point interval-valued curvature operator. It exposes one versioned, pointer-free C ABI to C, Rust, Julia and Python. An opt-in CUDA adapter is deliberately experimental and requires CPU replay of every result before commit.
+
+## Coordinated scientific software
+
+See the [verified release-train ledger](docs/RELEASE-TRAIN.md) for published members, exact artifact provenance and scope. Tarskian is the shared certificate interface; each scientific library retains authority over its own mathematics and numerical assumptions.
 
 ## Quickstart (Linux)
 
@@ -65,7 +69,7 @@ Linux x86-64, Rust 1.98.1 and Lean 4.36.0 + Std verified. No Mathlib, Lake depen
 ./scripts/gpu.sh
 ```
 
-Set TARSKIAN_LEAN, TARSKIAN_CARGO, TARSKIAN_RUSTC, and if needed standard Cargo linker settings to choose already-installed toolchains. Set TARSKIAN_GPU_ARCH to the appropriate NVCC target (default 120 for the development RTX 5060). Default Cargo build does not link CUDA or native-x86 leaves. For the opt-in native CPU backend, build the verified byte adapter and run scripts/verify-native.sh. The combined native/GPU experiment is a separate feature build. See `docs/TRUST.md` before using the GPU option or interpreting proof claims. The package is intentionally marked publish=false pending artifact qualification and registry publication.
+Set TARSKIAN_LEAN, TARSKIAN_CARGO, TARSKIAN_RUSTC, and if needed standard Cargo linker settings to choose already-installed toolchains. Set TARSKIAN_GPU_ARCH to the appropriate NVCC target (default 120 for the development RTX 5060). Default Cargo build does not link CUDA or native-x86 leaves. For the opt-in native CPU backend, build the verified byte adapter and run scripts/verify-native.sh. The combined native/GPU experiment is a separate feature build. See `docs/TRUST.md` before using the GPU option or interpreting proof claims. The default alpha crate and CPU build are a deliberately bounded execution contract; optional native and GPU experiments are not automatically certified by installing the crate.
 
 ## Worldvolume numerical contract
 
