@@ -6,7 +6,7 @@ once. Tarskian is the shared certificate and checked-runtime interface; each
 scientific library retains authority over its mathematical model and numerical
 assumptions.
 
-The current published inventory records **19 batches across 18 projects,
+The current published inventory records **20 batches across 19 projects,
 including 55 Rust crate versions**. This is an evolving train, not an
 assertion that every planned project or platform has shipped.
 
@@ -38,6 +38,8 @@ source commits, exact filenames, public artifact links and SHA-256 digests.
 
 | [Proofsense](https://github.com/alejandro-soto-franco/proofsense/releases/tag/proofsense-verified-dec29) | [0.2.0](https://crates.io/crates/proofsense/0.2.0) | — | Fail-closed evidence admission, portable native CLI, actual Lean-core bridge and finite verdict receipt; no live model or full Mathlib validation. |
 
+
+| [Meridian VS Code](https://github.com/alejandro-soto-franco/meridian-vscode/releases/tag/v0.1.1) | — | — | [0.1.1 VSIX preview](https://github.com/alejandro-soto-franco/meridian-vscode/releases/download/v0.1.1/meridian-vscode-0.1.1.vsix); offline Graphviz and source-level indicators, exact CLI installation and Chromium checks. Full editor-host and Lean/Mathlib not qualified. |
 
 ## Reading the evidence
 

@@ -1065,6 +1065,44 @@
         }
       ],
       "scope": "Fail-closed evidence admission, portable native CLI, actual Lean-core bridge and finite verdict receipt; no live model or full Mathlib validation."
+    },
+    {
+      "batch": "2027.01-meridian-vscode",
+      "member": "meridian-vscode",
+      "verified_at": "2026-12-29T11:51:42.152056+00:00",
+      "source_commit": "71c29bb52481c18fc40a48e1519d2dc1c3831fef",
+      "release_tag": "v0.1.1",
+      "github_release": "https://github.com/alejandro-soto-franco/meridian-vscode/releases/tag/v0.1.1",
+      "artifacts": [
+        {
+          "registry": "github",
+          "name": "meridian-vscode",
+          "version": "0.1.1",
+          "filename": "meridian-vscode-0.1.1.vsix",
+          "sha256": "f659a45ae13a7df74b0363e1345b405d893aeb67079dc1740ff6de1c507fbef4",
+          "size_bytes": 662508,
+          "public_url": "https://github.com/alejandro-soto-franco/meridian-vscode/releases/download/v0.1.1/meridian-vscode-0.1.1.vsix"
+        },
+        {
+          "registry": "github",
+          "name": "meridian-vscode-qualification",
+          "version": "0.1.1",
+          "filename": "qualification.md",
+          "sha256": "d765848e4fc7ccfc6d9cb7271ab46a76ee23ca49cc77e9e47a6fd089a9c87948",
+          "size_bytes": 1246,
+          "public_url": "https://github.com/alejandro-soto-franco/meridian-vscode/releases/download/v0.1.1/qualification.md"
+        },
+        {
+          "registry": "github",
+          "name": "meridian-vscode-qualification",
+          "version": "0.1.1",
+          "filename": "release-SHA256SUMS",
+          "sha256": "27a2e53d812eb2f7e6fc860081e21a5e1d7678fcbf08e2587e987af87007da39",
+          "size_bytes": 176,
+          "public_url": "https://github.com/alejandro-soto-franco/meridian-vscode/releases/download/v0.1.1/release-SHA256SUMS"
+        }
+      ],
+      "scope": "Offline Graphviz WASM, source-level sorry indicators, exact VSIX installation on official VS Code 1.85.2 CLI and actual Chromium renderer checks; preview only, no full editor-host or Lean/Mathlib verification."
     }
   ]
 }
