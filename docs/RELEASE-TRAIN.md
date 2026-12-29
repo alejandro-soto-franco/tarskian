@@ -6,8 +6,8 @@ once. Tarskian is the shared certificate and checked-runtime interface; each
 scientific library retains authority over its mathematical model and numerical
 assumptions.
 
-The current published inventory records **21 batches across 20 projects,
-including 55 Rust crate versions**. This is an evolving train, not an
+The current published inventory records **22 batches across 21 projects,
+including 61 Rust crate versions**. This is an evolving train, not an
 assertion that every planned project or platform has shipped.
 
 See the [machine-readable artifact inventory](release-train.json) for immutable
@@ -31,17 +31,12 @@ source commits, exact filenames, public artifact links and SHA-256 digests.
 | [Glazier](https://github.com/alejandro-soto-franco/glazier/releases/tag/glazier-0.4.1) | [0.4.1](https://crates.io/crates/glazier-core/0.4.1) (3 crates) | [0.4.1](https://pypi.org/project/glazier/0.4.1/) | Three Rust crates and Linux wheel; recoverable missing-CUDA-library path and existing transport receipt. |
 | [Commensal](https://github.com/alejandro-soto-franco/commensal/releases/tag/commensal-0.2.0) | [0.2.0](https://crates.io/crates/commensal/0.2.0) | [0.2.0 (GitHub)](https://github.com/alejandro-soto-franco/commensal/releases/download/commensal-0.2.0/commensal-0.2.0-cp310-abi3-manylinux_2_28_x86_64.whl) | Rust crate and GitHub Linux wheel; exact Ermak 0.4.0 dependency and marked censoring receipt. PyPI pending. |
 | [Rotorlab-GA](https://github.com/alejandro-soto-franco/rotorlab/releases/tag/rotorlab-ga-0.0.5) | [0.0.5](https://crates.io/crates/rotorlab-ga/0.0.5) | — | Rust GA crate and exact basis certificate across PGA2/3/4; no renderer release. |
-
 | [Kunita](https://github.com/alejandro-soto-franco/kunita/releases/tag/v0.1.0-alpha.1) | [0.1.0-alpha.1](https://crates.io/crates/kunita/0.1.0-alpha.1) | [0.1.0a1 (GitHub)](https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.1/kunita-0.1.0a1-cp310-abi3-manylinux_2_28_x86_64.whl) | Single stochastic-analysis crate, current Cartan geometry and consolidated rough processes; exact Linux Python wheel and pointer-free C/Julia ABI, finite phase receipt. PyPI pending. |
-
 | [Charney](https://github.com/alejandro-soto-franco/charney/releases/tag/charney-0.2.0) | [0.2.0](https://crates.io/crates/charney/0.2.0) | — | Transactional finite-volume RK4 integration; eight finite mesh certificates and large-mesh exact serial/parallel comparison. |
-
 | [Proofsense](https://github.com/alejandro-soto-franco/proofsense/releases/tag/proofsense-verified-dec29) | [0.2.0](https://crates.io/crates/proofsense/0.2.0) | — | Fail-closed evidence admission, portable native CLI, actual Lean-core bridge and finite verdict receipt; no live model or full Mathlib validation. |
-
-
 | [Meridian VS Code](https://github.com/alejandro-soto-franco/meridian-vscode/releases/tag/v0.1.1) | — | — | [0.1.1 VSIX preview](https://github.com/alejandro-soto-franco/meridian-vscode/releases/download/v0.1.1/meridian-vscode-0.1.1.vsix); offline Graphviz and source-level indicators, exact CLI installation and Chromium checks. Full editor-host and Lean/Mathlib not qualified. |
-
 | [SPIR-V Oxide](https://github.com/alejandro-soto-franco/spirv-oxide/releases/tag/v0.1.0-alpha.1) | [0.1.0-alpha.1 source](https://github.com/alejandro-soto-franco/spirv-oxide/releases/download/v0.1.0-alpha.1/spirv-oxide-0.1.0-alpha.1-source.tar.gz) | — | Bounded typed SSA to SPIR-V + Vulkan; independent structural validation, 143,018 Tarskian widened arithmetic lanes and actual RTX 5060 smoke. No Rust/MIR front end. |
+| [Elworthy](https://github.com/alejandro-soto-franco/elworthy/releases/tag/elworthy-verified-dec29) | [0.1.4](https://crates.io/crates/elworthy/0.1.4) (6 crates) | [0.1.4](https://pypi.org/project/elworthy/0.1.4/) | Exact packaged tests, checked JIT and stochastic sensitivity contracts, finite Tarskian receipt and glibc 2.28 Python replay. Kunita compatibility backend. |
 
 ## Reading the evidence
 
