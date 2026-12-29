@@ -1539,6 +1539,37 @@
         }
       ],
       "scope": "Two byte-identical portable wheel builds, installed real glibc 2.28 admission and missing CUDA, 522 rational complex outputs each on Mesa, physical Vulkan and physical CUDA, 96 concurrent Vulkan round trips on both adapters. GitHub only; PyPI unchanged."
+    },
+    {
+      "batch": "2027.01-cartan-spectral-patch",
+      "member": "cartan",
+      "verified_at": "2026-12-29T15:02:43.802611+00:00",
+      "source_commit": "b47d68bef4d1ec923e92b1db9a0f24c0cb829067",
+      "release_tag": "cartan-v0.12.1",
+      "github_release": "https://github.com/alejandro-soto-franco/cartan/releases/tag/cartan-v0.12.1",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "cartan-homog",
+          "version": "0.12.1",
+          "filename": "cartan-homog-0.12.1.crate",
+          "sha256": "3458bb854b8eb3cc2df92ecbf964d705b0ff8d556197e305dd4bc03026076911",
+          "size_bytes": 56506,
+          "public_url": "https://static.crates.io/crates/cartan-homog/cartan-homog-0.12.1.crate",
+          "source_commit": "b47d68bef4d1ec923e92b1db9a0f24c0cb829067"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan",
+          "version": "0.12.1",
+          "filename": "cartan-0.12.1.crate",
+          "sha256": "36fcb82b2adc0d8f0630d1ff1ec5a62d5753a8a7e52e7c2ca6eb2046204ca84b",
+          "size_bytes": 58313,
+          "public_url": "https://static.crates.io/crates/cartan/cartan-0.12.1.crate",
+          "source_commit": "b47d68bef4d1ec923e92b1db9a0f24c0cb829067"
+        }
+      ],
+      "scope": "Correct contrast polarization, discrete spectral projection and fail-closed convergence. Six 3D layered references on Mesa and RTX 5060, 56 finite Tarskian rational products, facade minimum Rust qualification. Python unchanged."
     }
   ]
 }

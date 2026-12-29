@@ -6,8 +6,8 @@ once. Tarskian is the shared certificate and checked-runtime interface; each
 scientific library retains authority over its mathematical model and numerical
 assumptions.
 
-The current published inventory records **26 batches across 22 projects,
-including 67 Rust crate versions**. This is an evolving train, not an
+The current published inventory records **27 batches across 22 projects,
+including 69 Rust crate versions**. This is an evolving train, not an
 assertion that every planned project or platform has shipped.
 
 See the [machine-readable artifact inventory](release-train.json) for immutable
@@ -41,6 +41,7 @@ source commits, exact filenames, public artifact links and SHA-256 digests.
 | [Plancherel](https://github.com/alejandro-soto-franco/plancherel/releases/tag/plancherel-rust-1.0.1) | [1.0.1](https://crates.io/crates/plancherel/1.0.1) (2 crates) | — | Vulkan allocation-lifetime correction; 144 round trips including 138 consecutive handle reuses on Mesa and RTX 5060, CUDA/Vulkan interop. No new Python wheel. |
 | [VonKarman](https://github.com/alejandro-soto-franco/vonkarman/releases/tag/vonkarman-0.3.1) | [0.3.1](https://crates.io/crates/vonkarman-core/0.3.1) (3 crates) | — | Odd-grid spectral and real-field corrections; finite exact witness; periodic source only. |
 | [Plancherel Python](https://github.com/alejandro-soto-franco/plancherel/releases/tag/plancherel-python-1.0.1) | — | [1.0.1 (GitHub)](https://github.com/alejandro-soto-franco/plancherel/releases/download/plancherel-python-1.0.1/plancherel-1.0.1-cp310-abi3-manylinux_2_28_x86_64.whl) | Exact paired wheels; old glibc import, Mesa and physical CUDA/Vulkan rational checks and concurrent Vulkan. PyPI pending. |
+| [Cartan](https://github.com/alejandro-soto-franco/cartan/releases/tag/cartan-v0.12.1) | [0.12.1](https://crates.io/crates/cartan/0.12.1) (2 crates) | — | Corrected spectral homogenisation; layered 3D references on software and physical Vulkan, exact finite witness. Python unchanged. |
 
 ## Reading the evidence
 
