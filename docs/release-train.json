@@ -1662,6 +1662,37 @@
         }
       ],
       "scope": "Checked launch geometry and 32-bit recurrence admission; 6,260 finite width/shape controls; all 52 PTX entries loaded on physical RTX 5060 and six fused kernels replayed with 9,929 output comparisons. Extracted Rust 1.75 and 1.98.1 tests. No pointer/alias proof or PTX regeneration claim."
+    },
+    {
+      "batch": "2027.01-kloeden-benchmark",
+      "member": "kloeden",
+      "verified_at": "2026-12-29T16:06:51.391320+00:00",
+      "source_commit": "1bf2ae7e56adc31325a3df6c017fef30876f8c70",
+      "release_tag": "v0.2.0",
+      "github_release": "https://github.com/alejandro-soto-franco/kloeden/releases/tag/v0.2.0",
+      "artifacts": [
+        {
+          "registry": "github",
+          "name": "kloeden-source",
+          "version": "0.2.0",
+          "filename": "kloeden-0.2.0-source.tar.gz",
+          "sha256": "07cb5ec3c4dd0fdd4ef02a0d1e3d9fc837ef2b79e5cf66bc65ad3b6a072c3fa6",
+          "size_bytes": 44808,
+          "public_url": "https://github.com/alejandro-soto-franco/kloeden/releases/download/v0.2.0/kloeden-0.2.0-source.tar.gz",
+          "source_commit": "1bf2ae7e56adc31325a3df6c017fef30876f8c70"
+        },
+        {
+          "registry": "github",
+          "name": "kloeden-evidence",
+          "version": "0.2.0",
+          "filename": "kloeden-0.2.0-evidence.tar.gz",
+          "sha256": "1ab75c2c1995f7a7baddc313fa4e60658f82cbc39658c4fff0e726f2928e4fff",
+          "size_bytes": 2379,
+          "public_url": "https://github.com/alejandro-soto-franco/kloeden/releases/download/v0.2.0/kloeden-0.2.0-evidence.tar.gz",
+          "source_commit": "1bf2ae7e56adc31325a3df6c017fef30876f8c70"
+        }
+      ],
+      "scope": "Exact source-only stochastic benchmark. 30,000 bit-identical common-input terminals across three schemes, 36,100 Tarskian extent controls, 16 complete benchmark rows and exact GBM likelihood-score correction. Independent RNG JIT lane separated. No registry crate or cloud speedup claim."
     }
   ]
 }

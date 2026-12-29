@@ -6,7 +6,7 @@ once. Tarskian is the shared certificate and checked-runtime interface; each
 scientific library retains authority over its mathematical model and numerical
 assumptions.
 
-The current published inventory records **29 batches across 24 projects,
+The current published inventory records **30 batches across 25 projects,
 including 73 Rust crate versions**. This is an evolving train, not an
 assertion that every planned project or platform has shipped.
 
@@ -44,6 +44,7 @@ source commits, exact filenames, public artifact links and SHA-256 digests.
 | [Cartan](https://github.com/alejandro-soto-franco/cartan/releases/tag/cartan-v0.12.1) | [0.12.1](https://crates.io/crates/cartan/0.12.1) (2 crates) | — | Corrected spectral homogenisation; layered 3D references on software and physical Vulkan, exact finite witness. Python unchanged. |
 | [Ferrum GPU](https://github.com/alejandro-soto-franco/ferrum-gpu/releases/tag/ferrum-host-0.4.0) | [0.4.0](https://crates.io/crates/ferrum-gpu/0.4.0) (3 crates) | — | Explicit raw launch boundary, owned CUDA allocations, checked width and physical replay. Python unchanged. |
 | [Candle oxide kernels](https://github.com/alejandro-soto-franco/candle-oxide-kernels/releases/tag/candle-oxide-kernels-0.2.0) | [0.2.0](https://crates.io/crates/candle-oxide-kernels/0.2.0) | — | Checked fused launch geometry, finite width receipts, Rust 1.75 and physical replay of six kernels. PTX unchanged. |
+| [Kloeden](https://github.com/alejandro-soto-franco/kloeden/releases/tag/v0.2.0) | — | — | [0.2.0 source and evidence](https://github.com/alejandro-soto-franco/kloeden/releases/download/v0.2.0/kloeden-0.2.0-source.tar.gz); exact common-input terminal replay, independent RNG provenance and corrected digital score. No speedup claim. |
 
 ## Reading the evidence
 
