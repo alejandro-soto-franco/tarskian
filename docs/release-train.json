@@ -1278,6 +1278,134 @@
         }
       ],
       "scope": "Six Rust crates and exact Linux x86-64 ABI3 wheel, JIT admission and stochastic sensitivity contracts; 76 native tests in source and packaged workspaces, Rust 1.89, genuine glibc 2.28, 24,576 actual JIT values and 36,864 finite Tarskian arithmetic operations. Compatibility backend for Kunita; no universal compiler or stochastic correctness theorem."
+    },
+    {
+      "batch": "2027.01-kunita-alpha2",
+      "member": "kunita",
+      "verified_at": "2026-12-29T13:22:28.484518+00:00",
+      "source_commit": "ac9baa311ca19f8aabed836f6247e08821c860f3",
+      "release_tag": "v0.1.0-alpha.2",
+      "github_release": "https://github.com/alejandro-soto-franco/kunita/releases/tag/v0.1.0-alpha.2",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "kunita",
+          "version": "0.1.0-alpha.2",
+          "filename": "kunita-0.1.0-alpha.2.crate",
+          "sha256": "99ff599c29d0a7b2c5f7d09217e315e9a1ff85c29f5efbfeead8830ca32fd1f4",
+          "size_bytes": 35872,
+          "public_url": "https://static.crates.io/crates/kunita/kunita-0.1.0-alpha.2.crate"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-qualification",
+          "version": "0.1.0-alpha.2",
+          "filename": "RECEIPT.md",
+          "sha256": "9c1675f36f1e9b9b6e9abf45e8735b69fe53082ecb84397371cce0816879581a",
+          "size_bytes": 2052,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/RECEIPT.md"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-qualification",
+          "version": "0.1.0-alpha.2",
+          "filename": "SHA256SUMS",
+          "sha256": "9b0d92e126f5fb3ed3a0a7f25418ec8d2d3e32b4762161a6d08cab51d8eb9243",
+          "size_bytes": 1146,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/SHA256SUMS"
+        },
+        {
+          "registry": "github",
+          "name": "kunita",
+          "version": "0.1.0-alpha.2",
+          "filename": "kunita-0.1.0a2-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "b387aaaa93097688e820e4f0f494b7e156d7170558940c1e2e89fcbe29249a38",
+          "size_bytes": 1331503,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/kunita-0.1.0a2-cp310-abi3-manylinux_2_28_x86_64.whl"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-abi",
+          "version": "0.1.0-alpha.2",
+          "filename": "kunita-abi-0.1.0-alpha.2-manylinux_2_28_x86_64.tar.gz",
+          "sha256": "4c7ac3ab3e5da21874137bc9454a95324b81a51ea16dbb56a2b10f9e6b091c0e",
+          "size_bytes": 1126763,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/kunita-abi-0.1.0-alpha.2-manylinux_2_28_x86_64.tar.gz"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-qualification",
+          "version": "0.1.0-alpha.2",
+          "filename": "kunita-alpha2-julia-smoke.log",
+          "sha256": "472d2b48badcd4b88402a9cbd6f9b811e4240c5e64dbcc2451326d3f129cc387",
+          "size_bytes": 210,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/kunita-alpha2-julia-smoke.log"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-qualification",
+          "version": "0.1.0-alpha.2",
+          "filename": "kunita-remapped-cross-glibc.json",
+          "sha256": "bb47cc41f2760eafa8ffefb9d94271c9262c7a118e8f0e210e31208950a4b0d1",
+          "size_bytes": 230,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/kunita-remapped-cross-glibc.json"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-qualification",
+          "version": "0.1.0-alpha.2",
+          "filename": "kunita-remapped-geometry-certificate.json",
+          "sha256": "7b46f45add7e24645ef0b4688f3f4469f2e598b0a8184db40a1539691ff45f64",
+          "size_bytes": 457,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/kunita-remapped-geometry-certificate.json"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-qualification",
+          "version": "0.1.0-alpha.2",
+          "filename": "kunita-remapped-geometry-receipt.json",
+          "sha256": "5fca2325eff67373d11563956537ff00da9bacd4a47957b52ffea018251f5871",
+          "size_bytes": 1077414,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/kunita-remapped-geometry-receipt.json"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-qualification",
+          "version": "0.1.0-alpha.2",
+          "filename": "kunita-remapped-moment-certificate.json",
+          "sha256": "fca2c70e2b71eb3c42a57bde6e86843689b5000d06119ceb47e2a52c1328392c",
+          "size_bytes": 479,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/kunita-remapped-moment-certificate.json"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-qualification",
+          "version": "0.1.0-alpha.2",
+          "filename": "kunita-remapped-moment-old-certificate.json",
+          "sha256": "c44d1fcfc600a27b3d0318a3586f5049801b6b261642af16e02869eea4af44c7",
+          "size_bytes": 479,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/kunita-remapped-moment-old-certificate.json"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-qualification",
+          "version": "0.1.0-alpha.2",
+          "filename": "kunita-remapped-moment-old-receipt.json",
+          "sha256": "72a0bda18e87340ef936e67cc7c1c8d51e3cde4456235dc0dd39208df61c9be7",
+          "size_bytes": 8665,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/kunita-remapped-moment-old-receipt.json"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-qualification",
+          "version": "0.1.0-alpha.2",
+          "filename": "kunita-remapped-moment-receipt.json",
+          "sha256": "b26257566e944354a23d6db98d47085479e03438dc4933ff8e4e3c9131c9426d",
+          "size_bytes": 8659,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/kunita-remapped-moment-receipt.json"
+        }
+      ],
+      "scope": "Current Elworthy 0.1.4 sensitivity pin; bounded exact terminal GBM moment scores through Rust, Python, C and Julia. 27 source and 27 packaged tests; 778 Julia checks; 144 bitwise Python/C values, 72 analytic references, 6144 Tarskian geometry lanes. Reproducible Linux x86-64 wheel and ABI; PyPI pending."
     }
   ]
 }

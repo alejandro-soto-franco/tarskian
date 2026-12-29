@@ -6,8 +6,8 @@ once. Tarskian is the shared certificate and checked-runtime interface; each
 scientific library retains authority over its mathematical model and numerical
 assumptions.
 
-The current published inventory records **22 batches across 21 projects,
-including 61 Rust crate versions**. This is an evolving train, not an
+The current published inventory records **23 batches across 21 projects,
+including 62 Rust crate versions**. This is an evolving train, not an
 assertion that every planned project or platform has shipped.
 
 See the [machine-readable artifact inventory](release-train.json) for immutable
@@ -37,6 +37,7 @@ source commits, exact filenames, public artifact links and SHA-256 digests.
 | [Meridian VS Code](https://github.com/alejandro-soto-franco/meridian-vscode/releases/tag/v0.1.1) | — | — | [0.1.1 VSIX preview](https://github.com/alejandro-soto-franco/meridian-vscode/releases/download/v0.1.1/meridian-vscode-0.1.1.vsix); offline Graphviz and source-level indicators, exact CLI installation and Chromium checks. Full editor-host and Lean/Mathlib not qualified. |
 | [SPIR-V Oxide](https://github.com/alejandro-soto-franco/spirv-oxide/releases/tag/v0.1.0-alpha.1) | [0.1.0-alpha.1 source](https://github.com/alejandro-soto-franco/spirv-oxide/releases/download/v0.1.0-alpha.1/spirv-oxide-0.1.0-alpha.1-source.tar.gz) | — | Bounded typed SSA to SPIR-V + Vulkan; independent structural validation, 143,018 Tarskian widened arithmetic lanes and actual RTX 5060 smoke. No Rust/MIR front end. |
 | [Elworthy](https://github.com/alejandro-soto-franco/elworthy/releases/tag/elworthy-verified-dec29) | [0.1.4](https://crates.io/crates/elworthy/0.1.4) (6 crates) | [0.1.4](https://pypi.org/project/elworthy/0.1.4/) | Exact packaged tests, checked JIT and stochastic sensitivity contracts, finite Tarskian receipt and glibc 2.28 Python replay. Kunita compatibility backend. |
+| [Kunita](https://github.com/alejandro-soto-franco/kunita/releases/tag/v0.1.0-alpha.2) | [0.1.0-alpha.2](https://crates.io/crates/kunita/0.1.0-alpha.2) | [0.1.0a2 (GitHub)](https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.2/kunita-0.1.0a2-cp310-abi3-manylinux_2_28_x86_64.whl) | Verified Elworthy 0.1.4 terminal score via Rust, Python, C and Julia; exact geometry and seeded finite likelihood-score comparisons. PyPI pending. |
 
 ## Reading the evidence
 
