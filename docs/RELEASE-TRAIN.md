@@ -2,19 +2,43 @@
 
 The release train coordinates independently qualified, dependency-consistent
 batches rather than assuming every library and target becomes available at
-once.
+once. Tarskian is the shared certificate and checked-runtime interface; each
+scientific library retains authority over its mathematical model and numerical
+assumptions.
 
-## Published batch: Cartan
+The current published inventory records **16 batches across 15 projects,
+including 52 Rust crate versions**. This is an evolving train, not an
+assertion that every planned project or platform has shipped.
 
-- Rust: [Cartan 0.12.0](https://crates.io/crates/cartan/0.12.0) and all fifteen
-  stable crate-family packages, individually downloaded and checked against
-  the verified archive digests.
-- Python: [Cartan 0.9.0](https://pypi.org/project/cartan/0.9.0/) Linux x86-64
-  CPython stable ABI, manylinux 2.28. Other targets remain unqualified.
-- [Immutable source and public artifact checksums](https://github.com/alejandro-soto-franco/cartan/releases/tag/cartan-v0.12.0)
-  at source commit `8046185760f1d5e63c9d14792846f2222d83c9c2`.
+See the [machine-readable artifact inventory](release-train.json) for immutable
+source commits, exact filenames, public artifact links and SHA-256 digests.
 
-The Cartan integration is a foundation for discrete exterior calculus and
-geometric PDE verification. Tarskian's current alpha does not assert
-universal correctness of Cartan or downstream numerical solvers. Further
-capability-specific certificates and releases will be recorded independently.
+| Project | Rust release | Python release | Verified scope |
+|---|---|---|---|
+| [Cartan](https://github.com/alejandro-soto-franco/cartan/releases/tag/cartan-v0.12.0) | [0.12.0](https://crates.io/crates/cartan/0.12.0) (15 crates) | [0.9.0](https://pypi.org/project/cartan/0.9.0/) | 15 Rust crates; Linux x86-64 ABI3 wheel. Other wheel targets are not included. |
+| [Tarskian](https://github.com/alejandro-soto-franco/tarskian/releases/tag/v0.1.0-alpha.1) | [0.1.0-alpha.1](https://crates.io/crates/tarskian/0.1.0-alpha.1) | [0.1.0a1 (GitHub)](https://github.com/alejandro-soto-franco/tarskian/releases/download/v0.1.0-alpha.1/tarskian-0.1.0a1-py3-none-manylinux_2_28_x86_64.whl) | CPU alpha; exact checked integer and interval examples. Python wheel on GitHub; PyPI pending. |
+| [Volterra](https://github.com/alejandro-soto-franco/volterra/releases/tag/verified-volterra-0.12.0) | [0.12.0](https://crates.io/crates/volterra/0.12.0) (5 crates) | [0.12.0](https://pypi.org/project/volterra-py/0.12.0/) | Five Rust crates and Linux ABI3 wheel; corrected mesh projection and selected native/numerical tests. |
+| [Plancherel](https://github.com/alejandro-soto-franco/plancherel/releases/tag/plancherel-rust-1.0.0) | [1.0.0](https://crates.io/crates/plancherel/1.0.0) (4 crates) | [plancherel 1.0.0](https://github.com/alejandro-soto-franco/plancherel/releases/download/plancherel-python-1.0.0/plancherel-1.0.0-cp310-abi3-manylinux_2_28_x86_64.whl), [gpufft 1.0.0](https://github.com/alejandro-soto-franco/plancherel/releases/download/plancherel-python-1.0.0/gpufft-1.0.0-py3-none-any.whl) | Four Rust crates; GitHub Python wheels for Plancherel and gpufft. CUDA and Vulkan checks; PyPI migration pending. |
+| [Collint](https://github.com/alejandro-soto-franco/collint/releases/tag/collint-0.1.2) | — | [0.1.2](https://pypi.org/project/collint/0.1.2/) | Linux ABI3 wheel; collision stress and transactional rollback tests. |
+| [Vitali](https://github.com/alejandro-soto-franco/vitali/releases/tag/vitali-0.2.0) | [0.2.0](https://crates.io/crates/vitali/0.2.0) | [0.2.0](https://pypi.org/project/vitali/0.2.0/) | Rust crate and Linux wheel; exact-rational finite operator and Gram-entry receipt. |
+| [Lichtung](https://github.com/alejandro-soto-franco/lichtung/releases/tag/lichtung-0.1.0) | [0.1.0](https://crates.io/crates/lichtung-clock/0.1.0) (5 crates) | — | Five Rust crates; independently replayed finite causal trace. |
+| [inferCNAsc](https://github.com/alejandro-soto-franco/inferCNAsc/releases/tag/infercnasc-0.2.1) | [0.2.1](https://crates.io/crates/infercnasc/0.2.1) | [0.2.1](https://pypi.org/project/infercnasc/0.2.1/) | Rust crate and Linux wheel; corrected gene-axis alignment and dimension validation. |
+| [Tikhonov](https://github.com/alejandro-soto-franco/tikhonov/releases/tag/tikhonov-0.1.1) | [0.1.1](https://crates.io/crates/tikhonov/0.1.1) (2 crates) | [0.1.1 (GitHub)](https://github.com/alejandro-soto-franco/tikhonov/releases/download/tikhonov-0.1.1/tikhonov-0.1.1-cp310-abi3-manylinux_2_28_x86_64.whl) | Two Rust crates and GitHub Linux wheel; checked affine cochain receipt. PyPI pending. |
+| [Bateman](https://github.com/alejandro-soto-franco/bateman/releases/tag/bateman-0.2.0) | [0.2.0](https://crates.io/crates/bateman-core/0.2.0) (2 crates) | — | Two Rust crates and checked finite event/mass-balance examples; no clinical validation. |
+| [Mermin](https://github.com/alejandro-soto-franco/mermin/releases/tag/mermin-0.6.0) | [0.6.0](https://crates.io/crates/mermin/0.6.0) (7 crates) | [0.6.0](https://pypi.org/project/mermin/0.6.0/) | Seven Rust crates; Linux wheel and source distribution; finite topology receipts. |
+| [Glazier](https://github.com/alejandro-soto-franco/glazier/releases/tag/glazier-0.4.0) | [0.4.0](https://crates.io/crates/glazier-core/0.4.0) (3 crates) | [0.4.0](https://pypi.org/project/glazier/0.4.0/) | Three Rust crates and Linux wheel; finite transport and CUDA field checks. |
+| [Ermak](https://github.com/alejandro-soto-franco/ermak/releases/tag/ermak-0.4.0) | [0.4.0](https://crates.io/crates/ermak/0.4.0) | [0.4.0](https://pypi.org/project/ermak/0.4.0/) | Rust crate and Linux wheel; marked-residence and radial MFPT checks; no biological calibration. |
+| [Glazier](https://github.com/alejandro-soto-franco/glazier/releases/tag/glazier-0.4.1) | [0.4.1](https://crates.io/crates/glazier-core/0.4.1) (3 crates) | [0.4.1](https://pypi.org/project/glazier/0.4.1/) | Three Rust crates and Linux wheel; recoverable missing-CUDA-library path and existing transport receipt. |
+| [Commensal](https://github.com/alejandro-soto-franco/commensal/releases/tag/commensal-0.2.0) | [0.2.0](https://crates.io/crates/commensal/0.2.0) | [0.2.0 (GitHub)](https://github.com/alejandro-soto-franco/commensal/releases/download/commensal-0.2.0/commensal-0.2.0-cp310-abi3-manylinux_2_28_x86_64.whl) | Rust crate and GitHub Linux wheel; exact Ermak 0.4.0 dependency and marked censoring receipt. PyPI pending. |
+| [Rotorlab-GA](https://github.com/alejandro-soto-franco/rotorlab/releases/tag/rotorlab-ga-0.0.5) | [0.0.5](https://crates.io/crates/rotorlab-ga/0.0.5) | — | Rust GA crate and exact basis certificate across PGA2/3/4; no renderer release. |
+
+
+## Reading the evidence
+
+The listed checks apply to the exact artifacts, platforms and finite test
+domains stated in their release notes. Tarskian's current alpha does not
+establish end-to-end universal CPU/GPU or floating-point correctness. The
+biological libraries' numerical checks do not establish biological or
+clinical validity. Independent receipts are linked from the release pages
+where available. Unlisted platforms and pending publication routes are not
+implied to be qualified.

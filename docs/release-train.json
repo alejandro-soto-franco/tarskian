@@ -1,0 +1,956 @@
+{
+  "schema": "tarskian-public-release-train-v1",
+  "train": "2027.01",
+  "scope": "Verified public artifact inventory; independent qualification, not universal correctness. SHA-256 records identify released bytes.",
+  "batches": [
+    {
+      "batch": "2027.01-cartan",
+      "member": "cartan",
+      "verified_at": "2026-12-29T06:58:02Z",
+      "source_commit": "8046185760f1d5e63c9d14792846f2222d83c9c2",
+      "release_tag": "cartan-v0.12.0",
+      "github_release": "https://github.com/alejandro-soto-franco/cartan/releases/tag/cartan-v0.12.0",
+      "scope": "15 Rust crates; Linux x86-64 ABI3 wheel. Other wheel targets are not included.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "cartan",
+          "version": "0.12.0",
+          "filename": "cartan-0.12.0.crate",
+          "sha256": "3f159c0f12118abef86efac732ddd8056ce56bf293f70310f698d20261e8adc0",
+          "size_bytes": 58284,
+          "public_url": "https://static.crates.io/crates/cartan/cartan-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-complex",
+          "version": "0.12.0",
+          "filename": "cartan-complex-0.12.0.crate",
+          "sha256": "88d2dca6b47445078391485e94f8dac01ca9021940279cf9a832d5199ede1de5",
+          "size_bytes": 19569,
+          "public_url": "https://static.crates.io/crates/cartan-complex/cartan-complex-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-core",
+          "version": "0.12.0",
+          "filename": "cartan-core-0.12.0.crate",
+          "sha256": "10fb17bb8c4f09e0eec68772669a543e92b64e7ca925781990b4f13e8788153d",
+          "size_bytes": 27023,
+          "public_url": "https://static.crates.io/crates/cartan-core/cartan-core-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-dec",
+          "version": "0.12.0",
+          "filename": "cartan-dec-0.12.0.crate",
+          "sha256": "879d5ccab8aa233cc00ed94a99b4d361ec3c984cf68813dd6a55e37822a821cf",
+          "size_bytes": 58398,
+          "public_url": "https://static.crates.io/crates/cartan-dec/cartan-dec-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-geo",
+          "version": "0.12.0",
+          "filename": "cartan-geo-0.12.0.crate",
+          "sha256": "04a55cbf5f1bf8d34284196d4354d568bed92a9a207908ad2f41d57de1f27c35",
+          "size_bytes": 37630,
+          "public_url": "https://static.crates.io/crates/cartan-geo/cartan-geo-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-homog",
+          "version": "0.12.0",
+          "filename": "cartan-homog-0.12.0.crate",
+          "sha256": "291e1b6293087ed56dd4d026afd961e2db1e613d53fdd7f62f0282164fa5c270",
+          "size_bytes": 54359,
+          "public_url": "https://static.crates.io/crates/cartan-homog/cartan-homog-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-io",
+          "version": "0.12.0",
+          "filename": "cartan-io-0.12.0.crate",
+          "sha256": "6088b8fdc8595fc641779aaf4d26a495ad4d5570893f6871ca482ba98821e16b",
+          "size_bytes": 19536,
+          "public_url": "https://static.crates.io/crates/cartan-io/cartan-io-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-manifolds",
+          "version": "0.12.0",
+          "filename": "cartan-manifolds-0.12.0.crate",
+          "sha256": "83b0a43f4e2e19928aa45388d167dcdc3b8c8da877095ba10b02f82eb4d0c0c8",
+          "size_bytes": 128657,
+          "public_url": "https://static.crates.io/crates/cartan-manifolds/cartan-manifolds-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-matfree",
+          "version": "0.12.0",
+          "filename": "cartan-matfree-0.12.0.crate",
+          "sha256": "7cf21eb7920e00defe1cda071e51695803055bfbfe67d1169a6b1a061cdfe89a",
+          "size_bytes": 22603,
+          "public_url": "https://static.crates.io/crates/cartan-matfree/cartan-matfree-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-maxwell",
+          "version": "0.12.0",
+          "filename": "cartan-maxwell-0.12.0.crate",
+          "sha256": "fe4dcf8c80f1d9c16de2fe60929a1b423f6171db9bc564cb970b78fd1e2b1ea0",
+          "size_bytes": 25708,
+          "public_url": "https://static.crates.io/crates/cartan-maxwell/cartan-maxwell-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-mimetic",
+          "version": "0.12.0",
+          "filename": "cartan-mimetic-0.12.0.crate",
+          "sha256": "d2a4998c026da2502bf5c14c83ec6f094f05f33f23a208f22c79358b6da9d93b",
+          "size_bytes": 13017,
+          "public_url": "https://static.crates.io/crates/cartan-mimetic/cartan-mimetic-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-optim",
+          "version": "0.12.0",
+          "filename": "cartan-optim-0.12.0.crate",
+          "sha256": "049b6486fb984ba995d9b3111c8577cfe3d3d8f720ce54d2a8b33e49bdf800af",
+          "size_bytes": 17334,
+          "public_url": "https://static.crates.io/crates/cartan-optim/cartan-optim-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-patic",
+          "version": "0.12.0",
+          "filename": "cartan-patic-0.12.0.crate",
+          "sha256": "9dc68ac0482bbeb10e64665b78cb86668f4c86755edb4d932f93ebbeab3ee374",
+          "size_bytes": 82830,
+          "public_url": "https://static.crates.io/crates/cartan-patic/cartan-patic-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-remesh",
+          "version": "0.12.0",
+          "filename": "cartan-remesh-0.12.0.crate",
+          "sha256": "9779359340fccb0cb5d86c124279a48dabc4890f0969d9159c04c7d48b2818f7",
+          "size_bytes": 21376,
+          "public_url": "https://static.crates.io/crates/cartan-remesh/cartan-remesh-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "cartan-stochastic",
+          "version": "0.12.0",
+          "filename": "cartan-stochastic-0.12.0.crate",
+          "sha256": "bd6f831427b9d311c1e910fe68f22f58778ca9b9dd8981cbe1f1567291fd17d2",
+          "size_bytes": 15691,
+          "public_url": "https://static.crates.io/crates/cartan-stochastic/cartan-stochastic-0.12.0.crate"
+        },
+        {
+          "registry": "pypi",
+          "name": "cartan",
+          "version": "0.9.0",
+          "filename": "cartan-0.9.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "59a570ef1ecf891efc5496914ab83b0efe6f65002558dcc848063d5aba374824",
+          "size_bytes": 1809092,
+          "public_url": "https://pypi.org/project/cartan/0.9.0/",
+          "target": "cp310-abi3-manylinux_2_28_x86_64"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-tarskian-rust-alpha",
+      "member": "tarskian",
+      "verified_at": "2026-12-29T07:17:48Z",
+      "source_commit": "12e49c4cf6881086c865aac0779e963083233e95",
+      "release_tag": "v0.1.0-alpha.1",
+      "github_release": "https://github.com/alejandro-soto-franco/tarskian/releases/tag/v0.1.0-alpha.1",
+      "scope": "CPU alpha; exact checked integer and interval examples. Python wheel on GitHub; PyPI pending.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "tarskian",
+          "version": "0.1.0-alpha.1",
+          "filename": "tarskian-0.1.0-alpha.1.crate",
+          "sha256": "017a7e84a6785d2df8a13e4a8a29e565bcae4a82776398efe62d5871168b10f5",
+          "size_bytes": 25732,
+          "public_url": "https://static.crates.io/crates/tarskian/tarskian-0.1.0-alpha.1.crate"
+        },
+        {
+          "registry": "github",
+          "name": "tarskian",
+          "version": "0.1.0a1",
+          "filename": "tarskian-0.1.0a1-py3-none-manylinux_2_28_x86_64.whl",
+          "sha256": "0795d73d88b30ab938b2f34da3f5c45380c3d3c503ecb0fbd6685974ad78afbc",
+          "size_bytes": 216554,
+          "public_url": "https://github.com/alejandro-soto-franco/tarskian/releases/download/v0.1.0-alpha.1/tarskian-0.1.0a1-py3-none-manylinux_2_28_x86_64.whl"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-volterra",
+      "member": "volterra",
+      "verified_at": "2026-12-29T07:21:19Z",
+      "source_commit": "dd4dbce9b24c4e84e613f41019fcecd2872a5e2d",
+      "release_tag": "verified-volterra-0.12.0",
+      "github_release": "https://github.com/alejandro-soto-franco/volterra/releases/tag/verified-volterra-0.12.0",
+      "scope": "Five Rust crates and Linux ABI3 wheel; corrected mesh projection and selected native/numerical tests.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "volterra",
+          "version": "0.12.0",
+          "filename": "volterra-0.12.0.crate",
+          "sha256": "0c7bb988b03d17d9aee4d3b3233c977b56b410c84c146b79f871e73300172f5a",
+          "size_bytes": 22442,
+          "public_url": "https://static.crates.io/crates/volterra/volterra-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "volterra-braid",
+          "version": "0.12.0",
+          "filename": "volterra-braid-0.12.0.crate",
+          "sha256": "a853d67119952e6717dba7eeb1858263234f2effd6f39a249e7d33818fb08b6b",
+          "size_bytes": 125254,
+          "public_url": "https://static.crates.io/crates/volterra-braid/volterra-braid-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "volterra-core",
+          "version": "0.12.0",
+          "filename": "volterra-core-0.12.0.crate",
+          "sha256": "2efed95cce5ee8adb3f045cc1dac1db0ca0ef9727bde645fc70492b4f5ee8ede",
+          "size_bytes": 37234,
+          "public_url": "https://static.crates.io/crates/volterra-core/volterra-core-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "volterra-dec",
+          "version": "0.12.0",
+          "filename": "volterra-dec-0.12.0.crate",
+          "sha256": "6d703e862b8716394bac3379f21464d3ee2e845660e9a4880c8308a52eb242d5",
+          "size_bytes": 353109,
+          "public_url": "https://static.crates.io/crates/volterra-dec/volterra-dec-0.12.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "volterra-fd",
+          "version": "0.12.0",
+          "filename": "volterra-fd-0.12.0.crate",
+          "sha256": "f8445a33177a5bde74c6ad562cbaaddb5b56b0280570c6c02e1228844499ea69",
+          "size_bytes": 647270,
+          "public_url": "https://static.crates.io/crates/volterra-fd/volterra-fd-0.12.0.crate"
+        },
+        {
+          "registry": "github",
+          "name": "volterra-py",
+          "version": "0.12.0",
+          "filename": "volterra_py-0.12.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "b9af525416801cd15cb36c2870c97b3e4a978bb50c9c42981d72ab988bfb6d4d",
+          "size_bytes": 1374671,
+          "public_url": "https://github.com/alejandro-soto-franco/volterra/releases/download/verified-volterra-0.12.0/volterra_py-0.12.0-cp310-abi3-manylinux_2_28_x86_64.whl"
+        },
+        {
+          "registry": "pypi",
+          "name": "volterra-py",
+          "version": "0.12.0",
+          "filename": "volterra_py-0.12.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "b9af525416801cd15cb36c2870c97b3e4a978bb50c9c42981d72ab988bfb6d4d",
+          "size_bytes": 1374671,
+          "public_url": "https://pypi.org/project/volterra-py/0.12.0/"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-plancherel",
+      "member": "plancherel",
+      "verified_at": "2026-12-29T07:45:00Z",
+      "source_commit": "88c1b951b9ad4ecfa2ef59510ecdb604f8483d08",
+      "github_release": "https://github.com/alejandro-soto-franco/plancherel/releases/tag/plancherel-rust-1.0.0",
+      "python_source_commit": "ab11ff3cb092c744a9b38b3790856a00b30bb00c",
+      "github_python_release": "https://github.com/alejandro-soto-franco/plancherel/releases/tag/plancherel-python-1.0.0",
+      "scope": "Four Rust crates; GitHub Python wheels for Plancherel and gpufft. CUDA and Vulkan checks; PyPI migration pending.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "gpufft",
+          "version": "1.0.0",
+          "filename": "gpufft-1.0.0.crate",
+          "sha256": "f376fe0fbc4b33aefa6a69a4907698e96a1c5f845fcba286a8c12ff49e920bc2",
+          "size_bytes": 8886,
+          "public_url": "https://static.crates.io/crates/gpufft/gpufft-1.0.0.crate",
+          "source_commit": "88c1b951b9ad4ecfa2ef59510ecdb604f8483d08"
+        },
+        {
+          "registry": "crates.io",
+          "name": "gpufft-cuda-sys",
+          "version": "1.0.0",
+          "filename": "gpufft-cuda-sys-1.0.0.crate",
+          "sha256": "18579b9259713e477b3bd61e8efbeccbc11fc272773693c7a3a29e48bd34eae1",
+          "size_bytes": 12620,
+          "public_url": "https://static.crates.io/crates/gpufft-cuda-sys/gpufft-cuda-sys-1.0.0.crate",
+          "source_commit": "88c1b951b9ad4ecfa2ef59510ecdb604f8483d08"
+        },
+        {
+          "registry": "crates.io",
+          "name": "gpufft-vulkan-sys",
+          "version": "1.0.0",
+          "filename": "gpufft-vulkan-sys-1.0.0.crate",
+          "sha256": "26f5c7f4fe6fce9ef92e2b138006332c432e459cc4bbe17d0db180ee9b77f672",
+          "size_bytes": 211958,
+          "public_url": "https://static.crates.io/crates/gpufft-vulkan-sys/gpufft-vulkan-sys-1.0.0.crate",
+          "source_commit": "88c1b951b9ad4ecfa2ef59510ecdb604f8483d08"
+        },
+        {
+          "registry": "crates.io",
+          "name": "plancherel",
+          "version": "1.0.0",
+          "filename": "plancherel-1.0.0.crate",
+          "sha256": "33851c662ecb299ff518ce79c0b4a71f98197e74e44a8d2e1322e8de5821dc72",
+          "size_bytes": 53460,
+          "public_url": "https://static.crates.io/crates/plancherel/plancherel-1.0.0.crate",
+          "source_commit": "88c1b951b9ad4ecfa2ef59510ecdb604f8483d08"
+        },
+        {
+          "registry": "github",
+          "name": "gpufft",
+          "version": "1.0.0",
+          "filename": "gpufft-1.0.0-py3-none-any.whl",
+          "sha256": "5c99b355e0d8f93475cd3114d966a5c0ed447e225a943d66a20432dd8d1d0d1f",
+          "size_bytes": 6792,
+          "public_url": "https://github.com/alejandro-soto-franco/plancherel/releases/download/plancherel-python-1.0.0/gpufft-1.0.0-py3-none-any.whl",
+          "source_commit": "ab11ff3cb092c744a9b38b3790856a00b30bb00c"
+        },
+        {
+          "registry": "github",
+          "name": "plancherel",
+          "version": "1.0.0",
+          "filename": "plancherel-1.0.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "0ce27680a0c30a5d9e3a06e50293dd0c2d3b0710d935e5fbd00ea053bb24c806",
+          "size_bytes": 5036657,
+          "public_url": "https://github.com/alejandro-soto-franco/plancherel/releases/download/plancherel-python-1.0.0/plancherel-1.0.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "source_commit": "ab11ff3cb092c744a9b38b3790856a00b30bb00c"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-collint",
+      "member": "collint",
+      "verified_at": "2026-12-29T07:45:00Z",
+      "source_commit": "8430824efeb06c0a5ac5019e0df55a714fdd5e0e",
+      "release_tag": "collint-0.1.2",
+      "github_release": "https://github.com/alejandro-soto-franco/collint/releases/tag/collint-0.1.2",
+      "scope": "Linux ABI3 wheel; collision stress and transactional rollback tests.",
+      "artifacts": [
+        {
+          "registry": "pypi",
+          "name": "collint",
+          "version": "0.1.2",
+          "filename": "collint-0.1.2-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "021a884eefa27074ae9abccc449ad54ec97db07740dfc456b74edcaa8393de9e",
+          "size_bytes": 375474,
+          "public_url": "https://pypi.org/project/collint/0.1.2/"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-vitali",
+      "member": "vitali",
+      "verified_at": "2026-12-29T08:11:40.588725+00:00",
+      "source_commit": "ab7fe86a8306093d5cd6989bdfaa0613c684610f",
+      "release_tag": "vitali-0.2.0",
+      "github_release": "https://github.com/alejandro-soto-franco/vitali/releases/tag/vitali-0.2.0",
+      "scope": "Rust crate and Linux wheel; exact-rational finite operator and Gram-entry receipt.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "vitali",
+          "version": "0.2.0",
+          "filename": "vitali-0.2.0.crate",
+          "sha256": "3a0af547d9f96bf750112691ed32e7437f71a677c72367e892d61d5bd49a7d15",
+          "size_bytes": 38042,
+          "public_url": "https://static.crates.io/crates/vitali/vitali-0.2.0.crate"
+        },
+        {
+          "registry": "github",
+          "name": "vitali",
+          "version": "0.2.0",
+          "filename": "vitali-0.2.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "6f42c03bfc814f4230ef57a594682772a4ef2f50d02e831d10ca4e1b637afcf8",
+          "size_bytes": 1452150,
+          "public_url": "https://github.com/alejandro-soto-franco/vitali/releases/download/vitali-0.2.0/vitali-0.2.0-cp310-abi3-manylinux_2_28_x86_64.whl"
+        },
+        {
+          "registry": "github",
+          "name": "vitali-certificate",
+          "version": "0.2.0",
+          "filename": "vitali-tarskian-certificate.tar.gz",
+          "sha256": "e0998024b36df846a633dbb5e8ed652f9d17aaff27a8763023f2bdfb904f80ac",
+          "size_bytes": 56637,
+          "public_url": "https://github.com/alejandro-soto-franco/vitali/releases/download/vitali-0.2.0/vitali-tarskian-certificate.tar.gz"
+        },
+        {
+          "registry": "pypi",
+          "name": "vitali",
+          "version": "0.2.0",
+          "filename": "vitali-0.2.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "6f42c03bfc814f4230ef57a594682772a4ef2f50d02e831d10ca4e1b637afcf8",
+          "size_bytes": 1452150,
+          "public_url": "https://pypi.org/project/vitali/0.2.0/"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-lichtung",
+      "member": "lichtung",
+      "verified_at": "2026-12-29T08:11:40.589308+00:00",
+      "source_commit": "2e838ec69e391e09d2272c2d08c216bbaad6a0b7",
+      "release_tag": "lichtung-0.1.0",
+      "github_release": "https://github.com/alejandro-soto-franco/lichtung/releases/tag/lichtung-0.1.0",
+      "scope": "Five Rust crates; independently replayed finite causal trace.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "lichtung-clock",
+          "version": "0.1.0",
+          "filename": "lichtung-clock-0.1.0.crate",
+          "sha256": "e1be7a000aabc61f1f79437ea3b4bfc2a0d26dafa2c30861bb5bfbaed4e55b9a",
+          "size_bytes": 11545,
+          "public_url": "https://static.crates.io/crates/lichtung-clock/lichtung-clock-0.1.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "lichtung-core",
+          "version": "0.1.0",
+          "filename": "lichtung-core-0.1.0.crate",
+          "sha256": "e01c9174ff6d63884cd6e17f024fa50071547872720e8e570dc939b7e87f768a",
+          "size_bytes": 10705,
+          "public_url": "https://static.crates.io/crates/lichtung-core/lichtung-core-0.1.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "lichtung-log",
+          "version": "0.1.0",
+          "filename": "lichtung-log-0.1.0.crate",
+          "sha256": "e40275e3dfbd9e19894aa0eafd8331279f31eec981516c3be502c724b84b1b2f",
+          "size_bytes": 16585,
+          "public_url": "https://static.crates.io/crates/lichtung-log/lichtung-log-0.1.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "lichtung-prod",
+          "version": "0.1.0",
+          "filename": "lichtung-prod-0.1.0.crate",
+          "sha256": "01115df38d2e8a0143eb56040de5e9ecebfd712939cd2118ace148e72393cd9b",
+          "size_bytes": 24112,
+          "public_url": "https://static.crates.io/crates/lichtung-prod/lichtung-prod-0.1.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "lichtung-replay",
+          "version": "0.1.0",
+          "filename": "lichtung-replay-0.1.0.crate",
+          "sha256": "9187110b2349b0df01bc3e8e022752705d5ff5c61684c31563b086da37a25093",
+          "size_bytes": 23385,
+          "public_url": "https://static.crates.io/crates/lichtung-replay/lichtung-replay-0.1.0.crate"
+        },
+        {
+          "registry": "github",
+          "name": "lichtung-certificate",
+          "version": "0.1.0",
+          "filename": "lichtung-causal-certificate.tar.gz",
+          "sha256": "eecb6c5e0700703eab44d9f41c943aec6df9274a1c9dcbd3fe4f61a8a668e81d",
+          "size_bytes": 2109,
+          "public_url": "https://github.com/alejandro-soto-franco/lichtung/releases/download/lichtung-0.1.0/lichtung-causal-certificate.tar.gz"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-infercnasc",
+      "member": "infercnasc",
+      "verified_at": "2026-12-29T08:25:22.841286+00:00",
+      "source_commit": "2f32acab91a92be4ab65fdde32434bc1ed9f6e0d",
+      "release_tag": "infercnasc-0.2.1",
+      "github_release": "https://github.com/alejandro-soto-franco/inferCNAsc/releases/tag/infercnasc-0.2.1",
+      "scope": "Rust crate and Linux wheel; corrected gene-axis alignment and dimension validation.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "infercnasc",
+          "version": "0.2.1",
+          "filename": "infercnasc-0.2.1.crate",
+          "sha256": "b9d1a4221f68a82cbc9298748c76ad220990f5620131cc2980e9f0abfc5f5f6b",
+          "size_bytes": 20229,
+          "public_url": "https://static.crates.io/crates/infercnasc/infercnasc-0.2.1.crate"
+        },
+        {
+          "registry": "github",
+          "name": "infercnasc",
+          "version": "0.2.1",
+          "filename": "infercnasc-0.2.1-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "6c0549eef85dc83d231b0169cd34925aaaf76f545af8d279bf89c365008aefb9",
+          "size_bytes": 361779,
+          "public_url": "https://github.com/alejandro-soto-franco/inferCNAsc/releases/download/infercnasc-0.2.1/infercnasc-0.2.1-cp310-abi3-manylinux_2_28_x86_64.whl"
+        },
+        {
+          "registry": "pypi",
+          "name": "infercnasc",
+          "version": "0.2.1",
+          "filename": "infercnasc-0.2.1-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "6c0549eef85dc83d231b0169cd34925aaaf76f545af8d279bf89c365008aefb9",
+          "size_bytes": 361779,
+          "public_url": "https://pypi.org/project/infercnasc/0.2.1/"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-tikhonov",
+      "member": "tikhonov",
+      "verified_at": "2026-12-29T08:34:20.880336+00:00",
+      "source_commit": "306c9978fe246df54d1415d5a94cd4059d105038",
+      "release_tag": "tikhonov-0.1.1",
+      "github_release": "https://github.com/alejandro-soto-franco/tikhonov/releases/tag/tikhonov-0.1.1",
+      "scope": "Two Rust crates and GitHub Linux wheel; checked affine cochain receipt. PyPI pending.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "tikhonov",
+          "version": "0.1.1",
+          "filename": "tikhonov-0.1.1.crate",
+          "sha256": "20872ebd96a40d1b297c57fca341a08bb5f83e9ce1c709928f6c8356fc0ca2f9",
+          "size_bytes": 27892,
+          "public_url": "https://static.crates.io/crates/tikhonov/tikhonov-0.1.1.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "tikhonov-cli",
+          "version": "0.1.1",
+          "filename": "tikhonov-cli-0.1.1.crate",
+          "sha256": "5fb51813048961adbf0f014bb2ffb74a27f4cde2cc0558dd64645194f15cffa3",
+          "size_bytes": 26908,
+          "public_url": "https://static.crates.io/crates/tikhonov-cli/tikhonov-cli-0.1.1.crate"
+        },
+        {
+          "registry": "github",
+          "name": "tikhonov",
+          "version": "0.1.1",
+          "filename": "tikhonov-0.1.1-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "84911510c61519dd172c888f24b05833aabcad1dd0d3f0a4dd0384143d74f78b",
+          "size_bytes": 2582351,
+          "public_url": "https://github.com/alejandro-soto-franco/tikhonov/releases/download/tikhonov-0.1.1/tikhonov-0.1.1-cp310-abi3-manylinux_2_28_x86_64.whl"
+        },
+        {
+          "registry": "github",
+          "name": "tikhonov-edge-cochain-certificate",
+          "version": "0.1.1",
+          "filename": "tikhonov-edge-cochain-certificate.tar.gz",
+          "sha256": "fc9d044bfd350ae42e19db85930b9c14b84e24877401680ca71f1890dfdea496",
+          "size_bytes": 69943,
+          "public_url": "https://github.com/alejandro-soto-franco/tikhonov/releases/download/tikhonov-0.1.1/tikhonov-edge-cochain-certificate.tar.gz"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-bateman",
+      "member": "bateman",
+      "verified_at": "2026-12-29T08:41:39.665974+00:00",
+      "source_commit": "92922b28c9c0e0985e379a59e9c8833ca0d4e75f",
+      "release_tag": "bateman-0.2.0",
+      "github_release": "https://github.com/alejandro-soto-franco/bateman/releases/tag/bateman-0.2.0",
+      "scope": "Two Rust crates and checked finite event/mass-balance examples; no clinical validation.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "bateman-core",
+          "version": "0.2.0",
+          "filename": "bateman-core-0.2.0.crate",
+          "sha256": "7a51ab734dfb1872941230c005aae44843ff55dc44d493478a3770d143f644f5",
+          "size_bytes": 24237,
+          "public_url": "https://static.crates.io/crates/bateman-core/bateman-core-0.2.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "bateman-pd",
+          "version": "0.2.0",
+          "filename": "bateman-pd-0.2.0.crate",
+          "sha256": "7da1e0cb3fdf8b63bfc1cd4377fe04a9cf1a5841e029584e68ee0455e8fa6ed5",
+          "size_bytes": 11998,
+          "public_url": "https://static.crates.io/crates/bateman-pd/bateman-pd-0.2.0.crate"
+        },
+        {
+          "registry": "github",
+          "name": "bateman-event-certificate",
+          "version": "0.2.0",
+          "filename": "bateman-event-certificate.tar.gz",
+          "sha256": "a0c9a7840f361c8ef02f7e181ddc6f729584d0240c72c03a2b928a92c9b808b1",
+          "size_bytes": 28234,
+          "public_url": "https://github.com/alejandro-soto-franco/bateman/releases/download/bateman-0.2.0/bateman-event-certificate.tar.gz"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-mermin",
+      "member": "mermin",
+      "verified_at": "2026-12-29T09:07:18.797249+00:00",
+      "source_commit": "9c196522118d4a51fda22a28d76e79b5beb3d37d",
+      "release_tag": "mermin-0.6.0",
+      "github_release": "https://github.com/alejandro-soto-franco/mermin/releases/tag/mermin-0.6.0",
+      "scope": "Seven Rust crates; Linux wheel and source distribution; finite topology receipts.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "mermin",
+          "version": "0.6.0",
+          "filename": "mermin-0.6.0.crate",
+          "sha256": "0e352e194ff4bec3b91fa814b84e530a6ec35ab9ec40840f39fba3fef296f7de",
+          "size_bytes": 10691,
+          "public_url": "https://static.crates.io/crates/mermin/mermin-0.6.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "mermin-core",
+          "version": "0.6.0",
+          "filename": "mermin-core-0.6.0.crate",
+          "sha256": "aa1e97b5cf7c8b0ce1ee1a6338d091fe6899d1e1890cd5876abacbcecee7321b",
+          "size_bytes": 9646,
+          "public_url": "https://static.crates.io/crates/mermin-core/mermin-core-0.6.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "mermin-orient",
+          "version": "0.6.0",
+          "filename": "mermin-orient-0.6.0.crate",
+          "sha256": "cc491d17a15bb40848d50f00da7c4d72890e9769b6ab1e02beabd16aa8f9813d",
+          "size_bytes": 16133,
+          "public_url": "https://static.crates.io/crates/mermin-orient/mermin-orient-0.6.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "mermin-shape",
+          "version": "0.6.0",
+          "filename": "mermin-shape-0.6.0.crate",
+          "sha256": "aa297f8e73b13a0a6c858f66b2fb5abb6e022be4668564d6bbc7e094c9546be0",
+          "size_bytes": 11873,
+          "public_url": "https://static.crates.io/crates/mermin-shape/mermin-shape-0.6.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "mermin-stats",
+          "version": "0.6.0",
+          "filename": "mermin-stats-0.6.0.crate",
+          "sha256": "b4fcf9a354d8564bdbd50ee67206358d5b6afe5145fc932fccb7f862af8564df",
+          "size_bytes": 12664,
+          "public_url": "https://static.crates.io/crates/mermin-stats/mermin-stats-0.6.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "mermin-theory",
+          "version": "0.6.0",
+          "filename": "mermin-theory-0.6.0.crate",
+          "sha256": "32f35f0036e00e7072887a27fcc4be5dfa4ea9ec3ad304e2a994b35300613ecc",
+          "size_bytes": 11526,
+          "public_url": "https://static.crates.io/crates/mermin-theory/mermin-theory-0.6.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "mermin-topo",
+          "version": "0.6.0",
+          "filename": "mermin-topo-0.6.0.crate",
+          "sha256": "872a1dda4c5e2e07ac1b0373ffa3d01f49594777e7d11e343838c3ce3809aafa",
+          "size_bytes": 22372,
+          "public_url": "https://static.crates.io/crates/mermin-topo/mermin-topo-0.6.0.crate"
+        },
+        {
+          "registry": "github",
+          "name": "mermin",
+          "version": "0.6.0",
+          "filename": "mermin-0.6.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+          "sha256": "10056d6ca38bff12477909442ad976cb96b718a8b438351ae0888fb48ebd52d5",
+          "size_bytes": 461238,
+          "public_url": "https://github.com/alejandro-soto-franco/mermin/releases/download/mermin-0.6.0/mermin-0.6.0-cp312-cp312-manylinux_2_28_x86_64.whl"
+        },
+        {
+          "registry": "github",
+          "name": "mermin",
+          "version": "0.6.0",
+          "filename": "mermin-0.6.0.tar.gz",
+          "sha256": "ae1b7d7c9f69b4e9897a3448d048148d8577e3c85f54ac0c205de592d5a71109",
+          "size_bytes": 98693,
+          "public_url": "https://github.com/alejandro-soto-franco/mermin/releases/download/mermin-0.6.0/mermin-0.6.0.tar.gz"
+        },
+        {
+          "registry": "github",
+          "name": "mermin-topology-certificate",
+          "version": "0.6.0",
+          "filename": "mermin-topology-certificate.tar.gz",
+          "sha256": "629f358bdff9032ff233be255490c619da03343144ebcb294cd60f7a7a71bbf5",
+          "size_bytes": 79154,
+          "public_url": "https://github.com/alejandro-soto-franco/mermin/releases/download/mermin-0.6.0/mermin-topology-certificate.tar.gz"
+        },
+        {
+          "registry": "pypi",
+          "name": "mermin",
+          "version": "0.6.0",
+          "filename": "mermin-0.6.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+          "sha256": "10056d6ca38bff12477909442ad976cb96b718a8b438351ae0888fb48ebd52d5",
+          "size_bytes": 461238,
+          "public_url": "https://files.pythonhosted.org/packages/19/45/e9d79c2fd935aff5ce08634b44c0fc47205afe4897c0e1cf3d346cc1f7a1/mermin-0.6.0-cp312-cp312-manylinux_2_28_x86_64.whl"
+        },
+        {
+          "registry": "pypi",
+          "name": "mermin",
+          "version": "0.6.0",
+          "filename": "mermin-0.6.0.tar.gz",
+          "sha256": "ae1b7d7c9f69b4e9897a3448d048148d8577e3c85f54ac0c205de592d5a71109",
+          "size_bytes": 98693,
+          "public_url": "https://files.pythonhosted.org/packages/cb/e9/d32efbef6e5f72931ce3884c00d11bcf7493abe461cd51e03bc5c7a7213b/mermin-0.6.0.tar.gz"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-glazier",
+      "member": "glazier",
+      "verified_at": "2026-12-29T09:23:25.344448+00:00",
+      "source_commit": "c90eb3461f36cf33ab1dbf0f3d7e47711cad4e0f",
+      "release_tag": "glazier-0.4.0",
+      "github_release": "https://github.com/alejandro-soto-franco/glazier/releases/tag/glazier-0.4.0",
+      "scope": "Three Rust crates and Linux wheel; finite transport and CUDA field checks.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "glazier-core",
+          "version": "0.4.0",
+          "filename": "glazier-core-0.4.0.crate",
+          "sha256": "12d5e110da767ea3126665ee73146ba944fcbf983facae74042e839958a6ba2e",
+          "size_bytes": 32292,
+          "public_url": "https://static.crates.io/crates/glazier-core/glazier-core-0.4.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "glazier-cpm",
+          "version": "0.4.0",
+          "filename": "glazier-cpm-0.4.0.crate",
+          "sha256": "176b460c4949a8241e37f251436368a68eb772b391451fe5259acb3208fcae39",
+          "size_bytes": 7015,
+          "public_url": "https://static.crates.io/crates/glazier-cpm/glazier-cpm-0.4.0.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "glazier-cuda",
+          "version": "0.4.0",
+          "filename": "glazier-cuda-0.4.0.crate",
+          "sha256": "725fbfdd565fe5e8744880a00e5b50a591cbbf5668ba93f849c03b0166cd2904",
+          "size_bytes": 16874,
+          "public_url": "https://static.crates.io/crates/glazier-cuda/glazier-cuda-0.4.0.crate"
+        },
+        {
+          "registry": "github",
+          "name": "glazier",
+          "version": "0.4.0",
+          "filename": "glazier-0.4.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "7a227a1de0a9e3251ded7a0132c5ded91d89e56ff578606f79f6ff596dc09919",
+          "size_bytes": 475338,
+          "public_url": "https://github.com/alejandro-soto-franco/glazier/releases/download/glazier-0.4.0/glazier-0.4.0-cp310-abi3-manylinux_2_28_x86_64.whl"
+        },
+        {
+          "registry": "github",
+          "name": "glazier-transport-certificate",
+          "version": "0.4.0",
+          "filename": "glazier-transport-certificate.tar.gz",
+          "sha256": "6b770ed8d867f3f8650636bc53daed62e33b410f97be8d1719464d8feedd739a",
+          "size_bytes": 23977,
+          "public_url": "https://github.com/alejandro-soto-franco/glazier/releases/download/glazier-0.4.0/glazier-transport-certificate.tar.gz"
+        },
+        {
+          "registry": "pypi",
+          "name": "glazier",
+          "version": "0.4.0",
+          "filename": "glazier-0.4.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "7a227a1de0a9e3251ded7a0132c5ded91d89e56ff578606f79f6ff596dc09919",
+          "size_bytes": 475338,
+          "public_url": "https://files.pythonhosted.org/packages/01/a9/2bb36c77afe13a1ca0d43c11edc54e496573a0f3a43ac55000626f06dc11/glazier-0.4.0-cp310-abi3-manylinux_2_28_x86_64.whl"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-ermak",
+      "member": "ermak",
+      "verified_at": "2026-12-29T09:36:52.614316+00:00",
+      "source_commit": "3fee80d426882c69d0815c5fb2eeccae0a176484",
+      "release_tag": "ermak-0.4.0",
+      "github_release": "https://github.com/alejandro-soto-franco/ermak/releases/tag/ermak-0.4.0",
+      "scope": "Rust crate and Linux wheel; marked-residence and radial MFPT checks; no biological calibration.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "ermak",
+          "version": "0.4.0",
+          "filename": "ermak-0.4.0.crate",
+          "sha256": "5d90ecc14353434a412a9105ec094356db1326be7c116b53c20f82a3bb79d7e8",
+          "size_bytes": 5670883,
+          "public_url": "https://static.crates.io/crates/ermak/ermak-0.4.0.crate"
+        },
+        {
+          "registry": "github",
+          "name": "ermak",
+          "version": "0.4.0",
+          "filename": "ermak-0.4.0-cp39-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "f2023f5c0f7ddf523e2a57bd01c78435e7d4fe89fc0ae58c9f22406b82d0df45",
+          "size_bytes": 408202,
+          "public_url": "https://github.com/alejandro-soto-franco/ermak/releases/download/ermak-0.4.0/ermak-0.4.0-cp39-abi3-manylinux_2_28_x86_64.whl"
+        },
+        {
+          "registry": "github",
+          "name": "ermak-residence-certificate",
+          "version": "0.4.0",
+          "filename": "ermak-residence-certificate.tar.gz",
+          "sha256": "0ec494d7d2321040212a80f98846276e071713d99fe7f60636f10c1449152049",
+          "size_bytes": 23929,
+          "public_url": "https://github.com/alejandro-soto-franco/ermak/releases/download/ermak-0.4.0/ermak-residence-certificate.tar.gz"
+        },
+        {
+          "registry": "pypi",
+          "name": "ermak",
+          "version": "0.4.0",
+          "filename": "ermak-0.4.0-cp39-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "f2023f5c0f7ddf523e2a57bd01c78435e7d4fe89fc0ae58c9f22406b82d0df45",
+          "size_bytes": 408202,
+          "public_url": "https://files.pythonhosted.org/packages/83/0f/e345d070f3cc722471a8ffa37ae6d5e37e77448c84321742e4319ba95457/ermak-0.4.0-cp39-abi3-manylinux_2_28_x86_64.whl"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-glazier-portability",
+      "member": "glazier",
+      "verified_at": "2026-12-29T09:45:50.939936+00:00",
+      "source_commit": "be7e8f7d3acad6e8a079c3dfdac3458c61ab3344",
+      "release_tag": "glazier-0.4.1",
+      "github_release": "https://github.com/alejandro-soto-franco/glazier/releases/tag/glazier-0.4.1",
+      "scope": "Three Rust crates and Linux wheel; recoverable missing-CUDA-library path and existing transport receipt.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "glazier-core",
+          "version": "0.4.1",
+          "filename": "glazier-core-0.4.1.crate",
+          "sha256": "82065e0baeeedd0bdcb757f09c14d56d5cf559cb170c3782e91e0104f1454913",
+          "size_bytes": 32290,
+          "public_url": "https://static.crates.io/crates/glazier-core/glazier-core-0.4.1.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "glazier-cpm",
+          "version": "0.4.1",
+          "filename": "glazier-cpm-0.4.1.crate",
+          "sha256": "7fd48719cd3ee030696455392ce9afdf0953539bffcf32d5c68be78560a3e7c3",
+          "size_bytes": 7016,
+          "public_url": "https://static.crates.io/crates/glazier-cpm/glazier-cpm-0.4.1.crate"
+        },
+        {
+          "registry": "crates.io",
+          "name": "glazier-cuda",
+          "version": "0.4.1",
+          "filename": "glazier-cuda-0.4.1.crate",
+          "sha256": "fef5d10585a22cece19da8a1b9b97a65812e1109b7391a62ed5f6d4b68cd1b3c",
+          "size_bytes": 17104,
+          "public_url": "https://static.crates.io/crates/glazier-cuda/glazier-cuda-0.4.1.crate"
+        },
+        {
+          "registry": "github",
+          "name": "glazier",
+          "version": "0.4.1",
+          "filename": "glazier-0.4.1-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "eb415c4155520c172b65d48762a8d7b3432e0c1e68812d731348c734221bc681",
+          "size_bytes": 475903,
+          "public_url": "https://github.com/alejandro-soto-franco/glazier/releases/download/glazier-0.4.1/glazier-0.4.1-cp310-abi3-manylinux_2_28_x86_64.whl"
+        },
+        {
+          "registry": "github",
+          "name": "glazier-transport-certificate",
+          "version": "0.4.1",
+          "filename": "glazier-transport-certificate.tar.gz",
+          "sha256": "6b770ed8d867f3f8650636bc53daed62e33b410f97be8d1719464d8feedd739a",
+          "size_bytes": 23977,
+          "public_url": "https://github.com/alejandro-soto-franco/glazier/releases/download/glazier-0.4.1/glazier-transport-certificate.tar.gz"
+        },
+        {
+          "registry": "pypi",
+          "name": "glazier",
+          "version": "0.4.1",
+          "filename": "glazier-0.4.1-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "eb415c4155520c172b65d48762a8d7b3432e0c1e68812d731348c734221bc681",
+          "size_bytes": 475903,
+          "public_url": "https://files.pythonhosted.org/packages/c9/54/2cd218166146a1f9c2b17357fad2bd1ab2f8d706b694178173737e9577ea/glazier-0.4.1-cp310-abi3-manylinux_2_28_x86_64.whl"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-commensal",
+      "member": "commensal",
+      "verified_at": "2026-12-29T09:52:15.257584+00:00",
+      "source_commit": "aba4091a91fa5bf9d78c9b34f5295338eb388636",
+      "release_tag": "commensal-0.2.0",
+      "github_release": "https://github.com/alejandro-soto-franco/commensal/releases/tag/commensal-0.2.0",
+      "scope": "Rust crate and GitHub Linux wheel; exact Ermak 0.4.0 dependency and marked censoring receipt. PyPI pending.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "commensal",
+          "version": "0.2.0",
+          "filename": "commensal-0.2.0.crate",
+          "sha256": "65738601797161fbe6c0c64275ecc691a8044369dc7119d9cac7345fa51753a9",
+          "size_bytes": 26670,
+          "public_url": "https://static.crates.io/crates/commensal/commensal-0.2.0.crate"
+        },
+        {
+          "registry": "github",
+          "name": "commensal",
+          "version": "0.2.0",
+          "filename": "commensal-0.2.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "92a4aa3d9f72c279f8f540f40da5692fab73308417e4ae0781f6ba0550488768",
+          "size_bytes": 300870,
+          "public_url": "https://github.com/alejandro-soto-franco/commensal/releases/download/commensal-0.2.0/commensal-0.2.0-cp310-abi3-manylinux_2_28_x86_64.whl"
+        },
+        {
+          "registry": "github",
+          "name": "commensal",
+          "version": "0.2.0",
+          "filename": "commensal-survival-certificate.tar.gz",
+          "sha256": "e57775357d83cf0c4cec9fc7fadf4c7ffe2b868cee826adf0e58dfe06acadfa7",
+          "size_bytes": 6766,
+          "public_url": "https://github.com/alejandro-soto-franco/commensal/releases/download/commensal-0.2.0/commensal-survival-certificate.tar.gz"
+        }
+      ]
+    },
+    {
+      "batch": "2027.01-rotorlab-ga",
+      "member": "rotorlab",
+      "verified_at": "2026-12-29T09:58:56.940238+00:00",
+      "source_commit": "c805cbcd4d139663a96de3b6e1f54b3fe1b2652b",
+      "release_tag": "rotorlab-ga-0.0.5",
+      "github_release": "https://github.com/alejandro-soto-franco/rotorlab/releases/tag/rotorlab-ga-0.0.5",
+      "scope": "Rust GA crate and exact basis certificate across PGA2/3/4; no renderer release.",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "rotorlab-ga",
+          "version": "0.0.5",
+          "filename": "rotorlab-ga-0.0.5.crate",
+          "sha256": "fadf1fb3622981067237ab73fcec34157c051f5c4715448b7d55a48a370b84e7",
+          "size_bytes": 69509,
+          "public_url": "https://static.crates.io/crates/rotorlab-ga/rotorlab-ga-0.0.5.crate"
+        },
+        {
+          "registry": "github",
+          "name": "rotorlab-ga",
+          "version": "0.0.5",
+          "filename": "rotorlab-ga-basis-certificate.tar.gz",
+          "sha256": "60e4db636c6e91a0caf5f7eb93f6f117c6d81d4b04509abf39b57f9b37a2e60d",
+          "size_bytes": 7266,
+          "public_url": "https://github.com/alejandro-soto-franco/rotorlab/releases/download/rotorlab-ga-0.0.5/rotorlab-ga-basis-certificate.tar.gz"
+        }
+      ]
+    }
+  ]
+}
