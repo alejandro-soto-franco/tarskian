@@ -1416,6 +1416,37 @@
         }
       ],
       "scope": "Current Elworthy 0.1.4 sensitivity pin; bounded exact terminal GBM moment scores through Rust, Python, C and Julia. 27 source and 27 packaged tests; 778 Julia checks; 144 bitwise Python/C values, 72 analytic references, 6144 Tarskian geometry lanes. Reproducible Linux x86-64 wheel and ABI; PyPI pending."
+    },
+    {
+      "batch": "2027.01-plancherel-native-patch",
+      "member": "plancherel",
+      "verified_at": "2026-12-29T13:59:01.377386+00:00",
+      "source_commit": "53150c6ec27bef616d16a850f099e907cbffe1fe",
+      "release_tag": "plancherel-rust-1.0.1",
+      "github_release": "https://github.com/alejandro-soto-franco/plancherel/releases/tag/plancherel-rust-1.0.1",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "plancherel",
+          "version": "1.0.1",
+          "filename": "plancherel-1.0.1.crate",
+          "sha256": "1d02c4b4617a979ea53827f0a8d1107991dc8833075167b765cf039ab3b6afb9",
+          "size_bytes": 55430,
+          "public_url": "https://static.crates.io/crates/plancherel/plancherel-1.0.1.crate",
+          "source_commit": "53150c6ec27bef616d16a850f099e907cbffe1fe"
+        },
+        {
+          "registry": "crates.io",
+          "name": "gpufft",
+          "version": "1.0.1",
+          "filename": "gpufft-1.0.1.crate",
+          "sha256": "096173db5459bd5e436937d20b9670e6ed1a46cf6728417205800613b9d2c111",
+          "size_bytes": 8888,
+          "public_url": "https://static.crates.io/crates/gpufft/gpufft-1.0.1.crate",
+          "source_commit": "53150c6ec27bef616d16a850f099e907cbffe1fe"
+        }
+      ],
+      "scope": "Two Rust crates; corrected Vulkan allocation identity, 144 round trips and 138 consecutive reuses on Mesa and RTX 5060, physical CUDA/Vulkan shared roundtrip. No new Python wheel."
     }
   ]
 }
