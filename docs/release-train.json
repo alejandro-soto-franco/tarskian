@@ -1693,6 +1693,67 @@
         }
       ],
       "scope": "Exact source-only stochastic benchmark. 30,000 bit-identical common-input terminals across three schemes, 36,100 Tarskian extent controls, 16 complete benchmark rows and exact GBM likelihood-score correction. Independent RNG JIT lane separated. No registry crate or cloud speedup claim."
+    },
+    {
+      "batch": "2027.01-daft-rotation",
+      "member": "daft-rotation",
+      "verified_at": "2026-12-29T16:10:20.272111+00:00",
+      "source_commit": "590e3746346da2234dfd47a556ed6c88ea5b176f",
+      "release_tag": "v0.2.0",
+      "github_release": "https://github.com/alejandro-soto-franco/daft-rotation/releases/tag/v0.2.0",
+      "artifacts": [
+        {
+          "registry": "github",
+          "name": "daft-rotation",
+          "version": "0.2.0",
+          "filename": "daft_rotation-0.2.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+          "sha256": "1fbd707df56ed0724ffb8b943fc934aac300054e92c8f75165a1d6b0527dca38",
+          "size_bytes": 720019,
+          "public_url": "https://github.com/alejandro-soto-franco/daft-rotation/releases/download/v0.2.0/daft_rotation-0.2.0-cp310-cp310-manylinux_2_28_x86_64.whl",
+          "source_commit": "590e3746346da2234dfd47a556ed6c88ea5b176f"
+        },
+        {
+          "registry": "github",
+          "name": "daft-rotation",
+          "version": "0.2.0",
+          "filename": "daft_rotation-0.2.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "sha256": "8a4a4cac27d6a7baac2ffa41334ff3642b0eeee3cc006f6528a7b0574fdeac0b",
+          "size_bytes": 720019,
+          "public_url": "https://github.com/alejandro-soto-franco/daft-rotation/releases/download/v0.2.0/daft_rotation-0.2.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "source_commit": "590e3746346da2234dfd47a556ed6c88ea5b176f"
+        },
+        {
+          "registry": "github",
+          "name": "daft-rotation",
+          "version": "0.2.0",
+          "filename": "daft_rotation-0.2.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+          "sha256": "a250f1c71d90d1dec55b6ffbfc21af653a5ffd7b89074c955937f0265fcac7b4",
+          "size_bytes": 720019,
+          "public_url": "https://github.com/alejandro-soto-franco/daft-rotation/releases/download/v0.2.0/daft_rotation-0.2.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+          "source_commit": "590e3746346da2234dfd47a556ed6c88ea5b176f"
+        },
+        {
+          "registry": "github",
+          "name": "daft-rotation",
+          "version": "0.2.0",
+          "filename": "daft_rotation-0.2.0.tar.gz",
+          "sha256": "10103aa92c069f834040cfdde55bd447d914a95c79225cf3769179dac1e58e28",
+          "size_bytes": 37732,
+          "public_url": "https://github.com/alejandro-soto-franco/daft-rotation/releases/download/v0.2.0/daft_rotation-0.2.0.tar.gz",
+          "source_commit": "590e3746346da2234dfd47a556ed6c88ea5b176f"
+        },
+        {
+          "registry": "github",
+          "name": "daft-rotation-qualification",
+          "version": "0.2.0",
+          "filename": "qualification.json",
+          "sha256": "fb28bc9f3ff930b7e9961ef9674bf5e547544aff33251bbfa670b2e1a2bd0a3a",
+          "size_bytes": 1684,
+          "public_url": "https://github.com/alejandro-soto-franco/daft-rotation/releases/download/v0.2.0/qualification.json",
+          "source_commit": "590e3746346da2234dfd47a556ed6c88ea5b176f"
+        }
+      ],
+      "scope": "Native Daft 0.7.26 with published SDK, 44 Rust tests, 2,400 exact Tarskian quaternion controls and 21,600 matrix entries, 8,000 adversarial 6D host probes. Three Linux manylinux 2.28 wheels for Python 3.10\u20133.12 share byte-identical native binary, 39 host tests each independently replayed. Exact sdist rebuilt. PyPI pending; no universal FFI proof."
     }
   ]
 }
