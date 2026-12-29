@@ -1027,6 +1027,44 @@
         }
       ],
       "scope": "Transactional finite-volume RK4 integration; eight finite mesh certificates and large-mesh exact serial/parallel comparison."
+    },
+    {
+      "batch": "2027.01-proofsense",
+      "member": "proofsense",
+      "verified_at": "2026-12-29T11:14:25.617879+00:00",
+      "source_commit": "1faa0570bb226449090469aaf5010086df09aaa1",
+      "release_tag": "proofsense-verified-dec29",
+      "github_release": "https://github.com/alejandro-soto-franco/proofsense/releases/tag/proofsense-verified-dec29",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "proofsense",
+          "version": "0.2.0",
+          "filename": "proofsense-0.2.0.crate",
+          "sha256": "173bbdead30a568303d90e24cd138a101f6c8690b0f350d4b8b2f1056f34880b",
+          "size_bytes": 69984,
+          "public_url": "https://static.crates.io/crates/proofsense/proofsense-0.2.0.crate"
+        },
+        {
+          "registry": "github",
+          "name": "proofsense",
+          "version": "0.2.0",
+          "filename": "proofsense-0.2.0-linux-x86_64-glibc228.tar.gz",
+          "sha256": "7f8c2e0889b3bfc13f6e6ca46d3d5e22db3dd876e8e64b8382a3d9d2f713e25d",
+          "size_bytes": 1999863,
+          "public_url": "https://github.com/alejandro-soto-franco/proofsense/releases/download/proofsense-verified-dec29/proofsense-0.2.0-linux-x86_64-glibc228.tar.gz"
+        },
+        {
+          "registry": "github",
+          "name": "proofsense-evidence-certificate",
+          "version": "0.2.0",
+          "filename": "proofsense-evidence-certificate.tar.gz",
+          "sha256": "7b8a5628301309e8d1d6e5ce67ad87efe4ce768a8af8e579bcf313922aea5f7d",
+          "size_bytes": 29320,
+          "public_url": "https://github.com/alejandro-soto-franco/proofsense/releases/download/proofsense-verified-dec29/proofsense-evidence-certificate.tar.gz"
+        }
+      ],
+      "scope": "Fail-closed evidence admission, portable native CLI, actual Lean-core bridge and finite verdict receipt; no live model or full Mathlib validation."
     }
   ]
 }

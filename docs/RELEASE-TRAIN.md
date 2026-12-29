@@ -6,8 +6,8 @@ once. Tarskian is the shared certificate and checked-runtime interface; each
 scientific library retains authority over its mathematical model and numerical
 assumptions.
 
-The current published inventory records **18 batches across 17 projects,
-including 54 Rust crate versions**. This is an evolving train, not an
+The current published inventory records **19 batches across 18 projects,
+including 55 Rust crate versions**. This is an evolving train, not an
 assertion that every planned project or platform has shipped.
 
 See the [machine-readable artifact inventory](release-train.json) for immutable
@@ -35,6 +35,8 @@ source commits, exact filenames, public artifact links and SHA-256 digests.
 | [Kunita](https://github.com/alejandro-soto-franco/kunita/releases/tag/v0.1.0-alpha.1) | [0.1.0-alpha.1](https://crates.io/crates/kunita/0.1.0-alpha.1) | [0.1.0a1 (GitHub)](https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.1/kunita-0.1.0a1-cp310-abi3-manylinux_2_28_x86_64.whl) | Single stochastic-analysis crate, current Cartan geometry and consolidated rough processes; exact Linux Python wheel and pointer-free C/Julia ABI, finite phase receipt. PyPI pending. |
 
 | [Charney](https://github.com/alejandro-soto-franco/charney/releases/tag/charney-0.2.0) | [0.2.0](https://crates.io/crates/charney/0.2.0) | — | Transactional finite-volume RK4 integration; eight finite mesh certificates and large-mesh exact serial/parallel comparison. |
+
+| [Proofsense](https://github.com/alejandro-soto-franco/proofsense/releases/tag/proofsense-verified-dec29) | [0.2.0](https://crates.io/crates/proofsense/0.2.0) | — | Fail-closed evidence admission, portable native CLI, actual Lean-core bridge and finite verdict receipt; no live model or full Mathlib validation. |
 
 
 ## Reading the evidence
