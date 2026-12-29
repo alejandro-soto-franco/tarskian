@@ -1570,6 +1570,57 @@
         }
       ],
       "scope": "Correct contrast polarization, discrete spectral projection and fail-closed convergence. Six 3D layered references on Mesa and RTX 5060, 56 finite Tarskian rational products, facade minimum Rust qualification. Python unchanged."
+    },
+    {
+      "batch": "2027.01-ferrum-host-contract",
+      "member": "ferrum-gpu",
+      "verified_at": "2026-12-29T15:43:10.259301+00:00",
+      "source_commit": "983a8a841ff99ef01bbe5646f75400021845aaa7",
+      "release_tag": "ferrum-host-0.4.0",
+      "github_release": "https://github.com/alejandro-soto-franco/ferrum-gpu/releases/tag/ferrum-host-0.4.0",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "ferrum-gpu-core",
+          "version": "0.4.0",
+          "filename": "ferrum-gpu-core-0.4.0.crate",
+          "sha256": "db7a5e37115195b2bcfbdde6bc2d271b8443c395dd74b1054d0df49b31f344f8",
+          "size_bytes": 13453,
+          "public_url": "https://static.crates.io/crates/ferrum-gpu-core/ferrum-gpu-core-0.4.0.crate",
+          "source_commit": "983a8a841ff99ef01bbe5646f75400021845aaa7"
+        },
+        {
+          "registry": "crates.io",
+          "name": "ferrum-gpu-cuda",
+          "version": "0.4.0",
+          "filename": "ferrum-gpu-cuda-0.4.0.crate",
+          "sha256": "93d2d1399381ec2467b0c9882794a15c1edf07401ecafdf708393694a07b2865",
+          "size_bytes": 14824,
+          "public_url": "https://static.crates.io/crates/ferrum-gpu-cuda/ferrum-gpu-cuda-0.4.0.crate",
+          "source_commit": "983a8a841ff99ef01bbe5646f75400021845aaa7"
+        },
+        {
+          "registry": "crates.io",
+          "name": "ferrum-gpu",
+          "version": "0.4.0",
+          "filename": "ferrum-gpu-0.4.0.crate",
+          "sha256": "d738e218b549fab5073df3498ef8c2393a07266ecb4f7682b9d2b991a5714464",
+          "size_bytes": 10075,
+          "public_url": "https://static.crates.io/crates/ferrum-gpu/ferrum-gpu-0.4.0.crate",
+          "source_commit": "983a8a841ff99ef01bbe5646f75400021845aaa7"
+        },
+        {
+          "registry": "github",
+          "name": "ferrum-launch-width",
+          "version": "0.4.0",
+          "filename": "ferrum-launch-width-receipt.json",
+          "sha256": "3cf7ba684d421308c7c33e093a235e0be0e865248ff78708c7500b3ef1101b22",
+          "size_bytes": 220,
+          "public_url": "https://github.com/alejandro-soto-franco/ferrum-gpu/releases/download/ferrum-host-0.4.0/ferrum-launch-width-receipt.json",
+          "source_commit": "983a8a841ff99ef01bbe5646f75400021845aaa7"
+        }
+      ],
+      "scope": "Explicit unsafe raw launch, opaque allocation ownership, checked width/context/manifest, exact content-bound cache. Rust1.89 and no_std, packaged physical CUDA and 2,660 finite Tarskian width controls. Python0.3.0 unchanged; no general GPU execution proof."
     }
   ]
 }
