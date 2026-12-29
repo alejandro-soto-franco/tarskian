@@ -6,11 +6,11 @@
     {
       "batch": "2027.01-cartan",
       "member": "cartan",
-      "verified_at": "2026-12-29T06:58:02Z",
+      "verified_at": "2026-12-29T13:44:55Z",
       "source_commit": "8046185760f1d5e63c9d14792846f2222d83c9c2",
       "release_tag": "cartan-v0.12.0",
       "github_release": "https://github.com/alejandro-soto-franco/cartan/releases/tag/cartan-v0.12.0",
-      "scope": "15 Rust crates; Linux x86-64 ABI3 wheel. Other wheel targets are not included.",
+      "scope": "15 Rust crates; Linux x86-64 ABI3 wheel and sdist. Source build qualified on Linux x86-64; other wheel targets not included.",
       "artifacts": [
         {
           "registry": "crates.io",
@@ -156,6 +156,16 @@
           "size_bytes": 1809092,
           "public_url": "https://pypi.org/project/cartan/0.9.0/",
           "target": "cp310-abi3-manylinux_2_28_x86_64"
+        },
+        {
+          "registry": "pypi",
+          "name": "cartan",
+          "version": "0.9.0",
+          "filename": "cartan-0.9.0.tar.gz",
+          "sha256": "6cc4e658467a8dc78fd0d5a82f97ed5c085c1f71593cac3805cbf689c5a4f162",
+          "size_bytes": 318145,
+          "public_url": "https://files.pythonhosted.org/packages/a4/7b/caf801befc8f9f7600a82b6c082c18493a50f5d8d542bf1501f12c8380bd/cartan-0.9.0.tar.gz",
+          "target": "sdist"
         }
       ]
     },
