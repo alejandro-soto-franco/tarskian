@@ -951,6 +951,53 @@
           "public_url": "https://github.com/alejandro-soto-franco/rotorlab/releases/download/rotorlab-ga-0.0.5/rotorlab-ga-basis-certificate.tar.gz"
         }
       ]
+    },
+    {
+      "batch": "2027.01-kunita-alpha",
+      "member": "kunita",
+      "verified_at": "2026-12-29T10:38:49.165581+00:00",
+      "source_commit": "707c239eb7b15813a576327b01b582c00f2fed87",
+      "release_tag": "v0.1.0-alpha.1",
+      "github_release": "https://github.com/alejandro-soto-franco/kunita/releases/tag/v0.1.0-alpha.1",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "kunita",
+          "version": "0.1.0-alpha.1",
+          "filename": "kunita-0.1.0-alpha.1.crate",
+          "sha256": "0daa4e4dc595ef8d86e6fa55f2be8a926849d0f76c850d1a7b5e12e19a4e6b99",
+          "size_bytes": 31859,
+          "public_url": "https://static.crates.io/crates/kunita/kunita-0.1.0-alpha.1.crate"
+        },
+        {
+          "registry": "github",
+          "name": "kunita",
+          "version": "0.1.0a1",
+          "filename": "kunita-0.1.0a1-cp310-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "1a27859cd0a6e9bc4d7ce08c145008781568aa4023da6a3569e86ba42538eba3",
+          "size_bytes": 375617,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.1/kunita-0.1.0a1-cp310-abi3-manylinux_2_28_x86_64.whl"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-abi",
+          "version": "0.1.0-alpha.1",
+          "filename": "kunita-abi-0.1.0-alpha.1-linux-x86_64-glibc228.tar.gz",
+          "sha256": "e287079ae54d4891858dd8ecb5055b6c8278d8d731aad070a50e441e3d5398e5",
+          "size_bytes": 189736,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.1/kunita-abi-0.1.0-alpha.1-linux-x86_64-glibc228.tar.gz"
+        },
+        {
+          "registry": "github",
+          "name": "kunita-geometry-certificate",
+          "version": "0.1.0-alpha.1",
+          "filename": "kunita-geometry-certificate.tar.gz",
+          "sha256": "676dce9f2b1121488b8dce0da4ab7bc2fcfa96032fac0def4ce5d8ff38bb38aa",
+          "size_bytes": 109675,
+          "public_url": "https://github.com/alejandro-soto-franco/kunita/releases/download/v0.1.0-alpha.1/kunita-geometry-certificate.tar.gz"
+        }
+      ],
+      "scope": "Single stochastic-analysis crate, current Cartan geometry and consolidated rough processes; exact Linux Python wheel and pointer-free C/Julia ABI, finite phase receipt. PyPI pending."
     }
   ]
 }
