@@ -6,8 +6,8 @@ once. Tarskian is the shared certificate and checked-runtime interface; each
 scientific library retains authority over its mathematical model and numerical
 assumptions.
 
-The current published inventory records **28 batches across 23 projects,
-including 72 Rust crate versions**. This is an evolving train, not an
+The current published inventory records **29 batches across 24 projects,
+including 73 Rust crate versions**. This is an evolving train, not an
 assertion that every planned project or platform has shipped.
 
 See the [machine-readable artifact inventory](release-train.json) for immutable
@@ -43,6 +43,7 @@ source commits, exact filenames, public artifact links and SHA-256 digests.
 | [Plancherel Python](https://github.com/alejandro-soto-franco/plancherel/releases/tag/plancherel-python-1.0.1) | — | [1.0.1 (GitHub)](https://github.com/alejandro-soto-franco/plancherel/releases/download/plancherel-python-1.0.1/plancherel-1.0.1-cp310-abi3-manylinux_2_28_x86_64.whl) | Exact paired wheels; old glibc import, Mesa and physical CUDA/Vulkan rational checks and concurrent Vulkan. PyPI pending. |
 | [Cartan](https://github.com/alejandro-soto-franco/cartan/releases/tag/cartan-v0.12.1) | [0.12.1](https://crates.io/crates/cartan/0.12.1) (2 crates) | — | Corrected spectral homogenisation; layered 3D references on software and physical Vulkan, exact finite witness. Python unchanged. |
 | [Ferrum GPU](https://github.com/alejandro-soto-franco/ferrum-gpu/releases/tag/ferrum-host-0.4.0) | [0.4.0](https://crates.io/crates/ferrum-gpu/0.4.0) (3 crates) | — | Explicit raw launch boundary, owned CUDA allocations, checked width and physical replay. Python unchanged. |
+| [Candle oxide kernels](https://github.com/alejandro-soto-franco/candle-oxide-kernels/releases/tag/candle-oxide-kernels-0.2.0) | [0.2.0](https://crates.io/crates/candle-oxide-kernels/0.2.0) | — | Checked fused launch geometry, finite width receipts, Rust 1.75 and physical replay of six kernels. PTX unchanged. |
 
 ## Reading the evidence
 

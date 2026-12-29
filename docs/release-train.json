@@ -1621,6 +1621,47 @@
         }
       ],
       "scope": "Explicit unsafe raw launch, opaque allocation ownership, checked width/context/manifest, exact content-bound cache. Rust1.89 and no_std, packaged physical CUDA and 2,660 finite Tarskian width controls. Python0.3.0 unchanged; no general GPU execution proof."
+    },
+    {
+      "batch": "2027.01-candle-oxide-consumer",
+      "member": "candle-oxide-kernels",
+      "verified_at": "2026-12-29T15:47:43.057015+00:00",
+      "source_commit": "60c2e2db604735556fb7a6c21ad8d4bf484c0586",
+      "release_tag": "candle-oxide-kernels-0.2.0",
+      "github_release": "https://github.com/alejandro-soto-franco/candle-oxide-kernels/releases/tag/candle-oxide-kernels-0.2.0",
+      "artifacts": [
+        {
+          "registry": "crates.io",
+          "name": "candle-oxide-kernels",
+          "version": "0.2.0",
+          "filename": "candle-oxide-kernels-0.2.0.crate",
+          "sha256": "e0f82fa3cfff2b6c615e1d993c23b54dca87752d7e29fcef7eb24f9955d85b05",
+          "size_bytes": 57921,
+          "public_url": "https://static.crates.io/crates/candle-oxide-kernels/candle-oxide-kernels-0.2.0.crate",
+          "source_commit": "60c2e2db604735556fb7a6c21ad8d4bf484c0586"
+        },
+        {
+          "registry": "github",
+          "name": "candle-launch-width",
+          "version": "0.2.0",
+          "filename": "candle-width-receipt.json",
+          "sha256": "51c2e3107be54a9f1270ac4e2cc56f5dad273dc048c8fd3da9c6c19262c4a986",
+          "size_bytes": 202,
+          "public_url": "https://github.com/alejandro-soto-franco/candle-oxide-kernels/releases/download/candle-oxide-kernels-0.2.0/candle-width-receipt.json",
+          "source_commit": "60c2e2db604735556fb7a6c21ad8d4bf484c0586"
+        },
+        {
+          "registry": "github",
+          "name": "candle-physical-replay",
+          "version": "0.2.0",
+          "filename": "candle-physical-replay.txt",
+          "sha256": "c6bb0f94fdeade4d82b6821af73f455a216860d566a6468f5514650607865047",
+          "size_bytes": 284,
+          "public_url": "https://github.com/alejandro-soto-franco/candle-oxide-kernels/releases/download/candle-oxide-kernels-0.2.0/candle-physical-replay.txt",
+          "source_commit": "60c2e2db604735556fb7a6c21ad8d4bf484c0586"
+        }
+      ],
+      "scope": "Checked launch geometry and 32-bit recurrence admission; 6,260 finite width/shape controls; all 52 PTX entries loaded on physical RTX 5060 and six fused kernels replayed with 9,929 output comparisons. Extracted Rust 1.75 and 1.98.1 tests. No pointer/alias proof or PTX regeneration claim."
     }
   ]
 }
