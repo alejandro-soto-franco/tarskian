@@ -1,0 +1,75 @@
+% Build with pdflatex, then run pdftocairo -png -singlefile -scale-to 1500 on the PDF.
+\documentclass[11pt,tikz,border=5pt]{standalone}
+\usepackage{amsmath,amssymb}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{ResearchBlue}{HTML}{2F5D9E}
+\definecolor{ResearchOrange}{HTML}{B25421}
+\definecolor{ResearchGrid}{HTML}{DEE4EB}
+\begin{document}
+\begin{tikzpicture}[x=1pt,y=1pt,line cap=round,line join=round,
+  every node/.style={text=black,inner sep=1pt},
+  title/.style={font=\bfseries\large},
+  arrow/.style={-{Stealth[length=5pt,width=4pt]},line width=1pt},
+  dark/.style={draw=ResearchBlue,line width=1.25pt},
+  warm/.style={draw=ResearchOrange,line width=1.25pt}]
+\path[use as bounding box] (0,0) rectangle (270,200);
+
+% To regenerate the coordinates, start with m_i = ((13i+7) mod 1000)*1024 + (i mod 17).
+% For each of 32 periodic steps, send floor(m_i/4) to the next cell.
+% For the rational reference, send exactly a quarter. Plot the largest absolute difference.
+\node[title] at (135,189) {Transport error stays below four quanta};
+\node at (135,169) {256 periodic cells $\cdot$ Courant number $1/4$};
+\begin{scope}[shift={(39,37)},x=6.8pt,y=21pt]
+  \foreach \y in {0,...,5}{
+    \draw[ResearchGrid] (0,\y)--(32,\y);
+    \node[left=3pt] at (0,\y) {$\y$};
+  }
+  \foreach \x in {0,8,16,24,32}{
+    \draw (\x,0)-- ++(0,-3pt) node[below=1pt] {$\x$};
+  }
+  \draw (0,5)--(0,0)--(32,0);
+  \draw[warm,arrow,dashed] (0,0)--(5,5);
+  \node[right] at (5.3,4.75) {Bound $=t$};
+  \draw[dark] plot[mark=*,mark size=1.4pt,mark options={fill=ResearchBlue,draw=none}]
+    coordinates {
+(0,0)
+(1,0.75)
+(2,0.9375)
+(3,1.25)
+(4,1.62109375)
+(5,1.7158203125)
+(6,1.5)
+(7,2.0524291992)
+(8,1.5359344482)
+(9,1.875)
+(10,1.5426702499)
+(11,1.69140625)
+(12,1.8208386898)
+(13,1.7417641133)
+(14,1.8870479986)
+(15,2.0228211628)
+(16,1.9720440886)
+(17,2.1972867546)
+(18,2.4078297535)
+(19,2.5986442518)
+(20,2.764304912)
+(21,2.8992967212)
+(22,2.9983484709)
+(23,3.056760307)
+(24,3.2393755454)
+(25,3.1164236551)
+(26,3.4493734671)
+(27,3.5586224097)
+(28,3.698416455)
+(29,3.7894863528)
+(30,3.8362174462)
+(31,3.8430046481)
+(32,3.8141284808)
+  };
+\end{scope}
+\node[rotate=90] at (9,90) {Max. error (quanta)};
+\node at (148,8) {Time step $t$};
+\end{tikzpicture}
+\end{document}

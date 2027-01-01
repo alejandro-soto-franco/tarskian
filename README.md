@@ -1,15 +1,20 @@
 # Tarskian
 
-**Compute. Certify. Reproduce.**
+![Rust · Numerical certificates](https://img.shields.io/badge/Rust-Numerical%20certificates-26675f?style=flat-square)
 
-A language-agnostic, proof-directed execution system for scientific computing.
-Alpha 0.1.0-alpha.1. Tarskian is an independent project, not a Rattle fork or a collection of partially verified dependencies. Its initial application is Worldvolume, but its semantics are not tied to biophysics.
+Run the Linux example to compute a result on the CPU and check its certificate independently. The alpha covers pointwise unsigned arithmetic and a fixed-point interval curvature operator. The experimental CUDA path requires CPU replay before a result can be accepted.
 
-This alpha is a working vertical slice, not an end-to-end proof of arbitrary native CPU/GPU code. The default runtime supports checked unsigned integer pointwise programs and a fixed-point interval-valued curvature operator. It exposes one versioned, pointer-free C ABI to C, Rust, Julia and Python. An opt-in CUDA adapter is deliberately experimental and requires CPU replay of every result before commit.
+C, Rust, Julia and Python use the same versioned C interface.
+
+[Quickstart (Linux)](#quickstart-linux) · [Architecture](#architecture)
+
+<img src="docs/readme/transport-error.png" width="610" alt="Maximum cell error at each step against the rational recurrence. The peak is 3.843 mass quanta over 32 steps.">
+
+An independent replay of the [transport example](demos/conservative-transport/) conserves all 122,996,728 mass quanta. The comparison uses the rational discrete scheme as its reference. [Figure source](docs/readme/transport-error.tex)
 
 ## Coordinated scientific software
 
-See the [verified release-train ledger](docs/RELEASE-TRAIN.md) for published members, exact artifact provenance and scope. Tarskian is the shared certificate interface; each scientific library retains authority over its own mathematics and numerical assumptions.
+See the [release inventory](docs/RELEASE-TRAIN.md) for published members, artefact provenance and scope. Tarskian is the shared certificate interface; each scientific library retains authority over its own mathematics and numerical assumptions.
 
 ## Quickstart (Linux)
 
